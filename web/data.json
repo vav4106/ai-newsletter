@@ -1,6 +1,39 @@
 {
-  "generated_at": "2026-11-28T18:31:52.881790+00:00",
+  "generated_at": "2026-11-28T23:57:16.077517+00:00",
   "articles": [
+    {
+      "id": "8b4cf66130da1c426134da20a45d13d0",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "",
+      "published_at": "2026-11-28T20:45:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "8dded3718529db92412fce1839a52f0d",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [&#8230;]",
+      "published_at": "2026-11-28T18:54:58+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "b9c3033227c0e91cc944ffe816e8c747",
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "link": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "summary": "",
+      "published_at": "2026-11-28T18:46:09+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "0540f518fe6334a2dfdc5492844c5bd8",
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
@@ -128,17 +161,6 @@
       "link": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
       "summary": "",
       "published_at": "2026-11-27T16:05:23+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "972a16390ec3560af4e139fa8fe3dd4c",
-      "title": "Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?",
-      "link": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/",
-      "summary": "",
-      "published_at": "2026-11-27T15:37:47+00:00",
       "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
@@ -563,33 +585,11 @@
       "body_preview": ""
     },
     {
-      "id": "c532650d4c1c9be576c5d435a1f46b1b",
-      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-      "link": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-      "summary": "",
-      "published_at": "2026-11-24T18:30:42+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "aa31d294929601a6bcf8f0971992311e",
       "title": "David Fincher is being dragged for suspected use of AI in his latest film",
       "link": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
       "summary": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that the movie is chock-full of uncanny, inconsistent visuals that make it [&#8230;]",
       "published_at": "2026-11-24T18:15:00+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "c85c39df947817a2619f17fd02bf8f85",
-      "title": "Tidal will start banning AI-generated music next month",
-      "link": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-      "summary": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead Robert Andersen. The move comes just months after Tidal began labeling and demonetizing tracks identified as 100 [&#8230;]",
-      "published_at": "2026-11-24T17:17:09+00:00",
       "source": "The Verge AI",
       "category": "consumer",
       "importance": "medium",
