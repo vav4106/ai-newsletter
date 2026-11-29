@@ -1,6 +1,61 @@
 {
-  "generated_at": "2026-11-29T04:45:51.439591+00:00",
+  "generated_at": "2026-11-29T13:49:02.401284+00:00",
   "articles": [
+    {
+      "id": "0f50bbaf7875755addae6d0073ceb1a9",
+      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+      "link": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+      "summary": "",
+      "published_at": "2026-11-29T12:37:38+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "1ab9c25d7b2cec6a61ef2287bf3bc790",
+      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+      "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "summary": "",
+      "published_at": "2026-11-29T11:12:57+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "24bd8b427dc2ebe83262193cbf4c82e8",
+      "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+      "link": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+      "summary": "",
+      "published_at": "2026-11-29T10:14:12+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "ab6c545f28f0bb3b3da0dcf08884acda",
+      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+      "link": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "summary": "",
+      "published_at": "2026-11-29T09:35:23+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "70169016d585761e8a1c12ad794bb3f7",
+      "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+      "link": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+      "summary": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page. The post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs appeared first on MarkTechPost .",
+      "published_at": "2026-11-29T05:22:39+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "8b4cf66130da1c426134da20a45d13d0",
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -117,50 +172,6 @@
       "link": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
       "summary": "",
       "published_at": "2026-11-27T19:38:37+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "806c41cf311d54e60ea2e0bb6a8236ec",
-      "title": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
-      "link": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
-      "summary": "",
-      "published_at": "2026-11-27T18:27:02+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "516bb7f8a8da1a3ec278d395dc544ad9",
-      "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
-      "link": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
-      "summary": "",
-      "published_at": "2026-11-27T16:58:56+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "3b3b48d9cf15f9ec478cde8b38bfba0b",
-      "title": "Hackers breached the US Air Force's flagship Cloud One platform, report says",
-      "link": "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/",
-      "summary": "",
-      "published_at": "2026-11-27T16:06:43+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "77b617e4dfada9f617508cb60a1fcd35",
-      "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
-      "link": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
-      "summary": "",
-      "published_at": "2026-11-27T16:05:23+00:00",
       "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
@@ -747,17 +758,6 @@
       "source": "Google DeepMind",
       "category": "research",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "ec72435d531d1aac2cc1e08cf09d3b66",
-      "title": "27 Cybersecurity Terms to Prepare You for the Age of AI",
-      "link": "https://www.marktechpost.com/2026/11/23/27-ai-cybersecurity-terms/",
-      "summary": "AI now sits on both sides of the security fight, and the vocabulary has changed with it. IBM&#8217;s 2026 Cost of a Data Breach Report found that 1 in 4 malicious breaches were AI-enabled, up 56% year over year. Those breaches cost an average of $6 million, about $1 million above the $4.99 million global [&#8230;] The post 27 Cybersecurity Terms to Prepare You for the Age of AI appeared first on MarkTechPost .",
-      "published_at": "2026-11-23T10:40:16+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
       "body_preview": ""
     },
     {
