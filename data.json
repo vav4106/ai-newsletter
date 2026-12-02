@@ -1,6 +1,688 @@
 {
-  "generated_at": "2026-12-01T20:51:38.340734+00:00",
+  "generated_at": "2026-12-02T16:29:26.747545+00:00",
   "articles": [
+    {
+      "id": "68e4161cd2d0be770b1a873198ad9b73",
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule [&#8230;]",
+      "published_at": "2026-12-02T16:00:00+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "ddb3f89ff6dd2ff7c3eef13c28706554",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "link": "https://huggingface.co/blog/allenai/molmoweb2",
+      "summary": "",
+      "published_at": "2026-12-02T15:59:23+00:00",
+      "source": "Hugging Face Blog",
+      "category": "tools",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "5c33aa8dba8ae271df924350edc56b53",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "summary": "",
+      "published_at": "2026-12-02T15:06:47+00:00",
+      "source": "Hugging Face Blog",
+      "category": "tools",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "1e65e8233f2c12ab17c69b7d5165268f",
+      "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
+      "link": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
+      "summary": "",
+      "published_at": "2026-12-02T15:01:49+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "0c8a1473e7143e2328649d40f3133caa",
+      "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+      "link": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+      "summary": "",
+      "published_at": "2026-12-02T14:43:22+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "9e02ee3d3354dad67497d94289f4faae",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "summary": "",
+      "published_at": "2026-12-02T14:35:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "e6771aecbe3ee325fdc204f916e1bc46",
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the [&#8230;]",
+      "published_at": "2026-12-02T14:30:00+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "76a8694e21915d01acdcbcab0048813a",
+      "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
+      "link": "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/",
+      "summary": "The cheapest AWS alternatives in December 2026 are DigitalOcean, Akamai Cloud, Vultr, Oracle Cloud and OVHcloud for servers. For storage, use Cloudflare R2 and Backblaze B2. For GPUs, use RunPod and Lambda. You can check Live GPU pricing: GPU Leaderboard · Chrome extension: GPU Leaderboard: Deploy It Most AWS bills are not driven by compute. [&#8230;] The post AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost appeared first on MarkTechPost .",
+      "published_at": "2026-12-02T14:24:20+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "1713c4f84557b65047ffdb5339e53936",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "summary": "",
+      "published_at": "2026-12-02T14:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "26fec37e2d7e765d46e2398d152f4202",
+      "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
+      "link": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
+      "summary": "Alibaba&#8217;s Qwen team has released Qwen-Audio-3.1-Live, a full-duplex speech model for live calls and task work. Qwen-Audio-3.1-Live is a hosted voice service that listens, speaks and hands work to a backend model at once. According to the launch post on X, it supports custom backend models and existing business agent systems. You can check the [&#8230;] The post Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work appeared first on MarkTechPost .",
+      "published_at": "2026-12-02T13:42:13+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "2c4f497fb80a9f7b505aafde4f7e05fe",
+      "title": "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang",
+      "link": "https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion/",
+      "summary": "IBM released Granite Docling V2, 2 Apache 2.0 vision-language models (2B and 500M) that convert page images into structured DocLang in one pass. The 2B scores 95.8 across 20,502 pages; the 500M runs 18.5 pages/s on 1 H100. The post Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang appeared first on MarkTechPost .",
+      "published_at": "2026-12-02T13:17:04+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "5247947c848b84686754b9e5d04981db",
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "summary": "",
+      "published_at": "2026-12-02T13:01:50+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "5b8a40f4e260b47b6e8d272785d5a9e3",
+      "title": "Motional goes driverless in Las Vegas",
+      "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "summary": "",
+      "published_at": "2026-12-02T13:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "9b33a283f1e2f3f6b12773dbef76b5bc",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "summary": "",
+      "published_at": "2026-12-02T13:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "38b63487d67e78a41dde056d8852144e",
+      "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+      "link": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+      "summary": "",
+      "published_at": "2026-12-02T12:59:04+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "819f7c1e42c7f63a43fe911df9567aac",
+      "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+      "link": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+      "summary": "",
+      "published_at": "2026-12-02T12:43:38+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "3b789089401f3b9d38a32af3fbef3dbc",
+      "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+      "link": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+      "summary": "",
+      "published_at": "2026-12-02T12:42:42+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "9bfbd3d4c82ae5b3a3599f9cf4447357",
+      "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+      "link": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+      "summary": "",
+      "published_at": "2026-12-02T12:41:00+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "74188f7a20d1ceb896ea4a88cc2a7c27",
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search [&#8230;]",
+      "published_at": "2026-12-02T12:27:57+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "13c26dd393740637e3c96f9add046e63",
+      "title": "Will Congress hunt Jensen Huang for sport?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of [&#8230;]",
+      "published_at": "2026-12-02T12:00:00+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "5f6fca85429c4e6f902c9fc27adc75b6",
+      "title": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass",
+      "link": "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/",
+      "summary": "Prior Labs released TabPFN-4, a tabular foundation model that uses up to 10 million rows as context in a single forward pass. It is live through the Prior Labs API, with open weights planned for 2027. The post Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass appeared first on MarkTechPost .",
+      "published_at": "2026-12-02T08:38:21+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "4b028e6c05a275af70dc59a5486c4a82",
+      "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+      "link": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+      "summary": "Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. It beats a mean-shift baseline on all 32 held-out splits. The post Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response appeared first on MarkTechPost .",
+      "published_at": "2026-12-02T06:54:35+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "e42cf74e8863d1ec3449b7900e43c5a1",
+      "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
+      "link": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
+      "summary": "Amazon released Ergo, a 1.1T-parameter open-weight MoE model with 55B active parameters and a 1M-token context, built for agentic coding. It scores 74.2% on DeepSWE and runs on Bedrock or self-hosted vLLM and SGLang. The post Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding appeared first on MarkTechPost .",
+      "published_at": "2026-12-02T06:25:46+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "857c3cca8fec5722e7e32e6f8ec01053",
+      "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+      "link": "https://arxiv.org/abs/2612.00004",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "4b59609e9ee38aaba47a13b46db7bfad",
+      "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+      "link": "https://arxiv.org/abs/2612.00012",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "71ee069e074cf53a008948416596d0ed",
+      "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+      "link": "https://arxiv.org/abs/2612.00018",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "ded4f26f16c66a0bff6db7034cbbc9c3",
+      "title": "Relational State Memory: Remembering What Relationships Become",
+      "link": "https://arxiv.org/abs/2612.00020",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "4f94de73e1dde4ae3f1a939e9fe4d87c",
+      "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+      "link": "https://arxiv.org/abs/2612.00081",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "f3916aaac9edf7ffac933309aefdf078",
+      "title": "A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering",
+      "link": "https://arxiv.org/abs/2612.00095",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "ec0cc376e6a4821cd5f0d43acc70c512",
+      "title": "Beyond Theorem-Proving: How Hard Are Mathematical Conjectures for AI?",
+      "link": "https://arxiv.org/abs/2612.00126",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "8a0dd0793de0932d43268702a3c67d0e",
+      "title": "Scaling Proactive Compute: When Agents Anticipate the Task",
+      "link": "https://arxiv.org/abs/2612.00191",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "dc380e62214ed95e8faf0348eca72b2d",
+      "title": "Improved Wire Lower Bounds for Constant-Depth Threshold Circuits Computing Parity",
+      "link": "https://arxiv.org/abs/2612.00239",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "226d8ce7d22e6cbc5c026037f0280bc0",
+      "title": "INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation",
+      "link": "https://arxiv.org/abs/2612.00262",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "48db01dedaf90eda538a9b755ec754ef",
+      "title": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution",
+      "link": "https://arxiv.org/abs/2612.00323",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "c592c7b6659fe200dafd6cf0cc4228f3",
+      "title": "SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs",
+      "link": "https://arxiv.org/abs/2612.00337",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "96fd8b3e7845c43977ab7b07bda8894a",
+      "title": "Knowledge or Capability? Choosing the Model and Its Document as One Decision",
+      "link": "https://arxiv.org/abs/2612.00339",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "d37f68704b9ffcc4ec846cd1cbfac68d",
+      "title": "Implementation Matters in Monitorability Evaluations",
+      "link": "https://arxiv.org/abs/2612.00347",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "0a56c5ecbbc83d63fb431a17cbf66fc2",
+      "title": "Separating Base-Model and RL Contributions to Math Reasoning Gains",
+      "link": "https://arxiv.org/abs/2612.00364",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "470a3b50d098dcac18b098d23842b017",
+      "title": "Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot",
+      "link": "https://arxiv.org/abs/2612.00384",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "5cfbe042cda2cd979c94836d4068b7a3",
+      "title": "Source Exclusion and Datamarking in Scientific Claim Verification under Prompt Injection",
+      "link": "https://arxiv.org/abs/2612.00409",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "a5e6a963bd935478764003a0ae4ca947",
+      "title": "FormalClaw: Reliable Agent Communication through Verification-Grounded Protocol",
+      "link": "https://arxiv.org/abs/2612.00411",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "5580f34da3a176e95fcadbdee90b78fb",
+      "title": "DRIFT: Unsupervised Unlearnable Segmentation via Semantic Structure Disruption",
+      "link": "https://arxiv.org/abs/2612.00438",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "f3e5dd46c0358af06754967416e3a688",
+      "title": "One Encoder, Many Nuances: Adding On-Device Text Classification Tasks in Closed Form",
+      "link": "https://arxiv.org/abs/2612.00445",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "25e38037d131dec5d94f02858c63ccc8",
+      "title": "LGSA: Cross-Scale Graph Domain Adaptation via Local-Global Structural Alignment",
+      "link": "https://arxiv.org/abs/2612.00457",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "ca7f932af57491c8559668e30fbe98e3",
+      "title": "Measuring Session State Recovery for Crashed LLM Agents",
+      "link": "https://arxiv.org/abs/2612.00477",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "ff7ca7e97ed9c43c169f34f7a142f3f6",
+      "title": "Learning to Redirect and Stop: Self-Teaching Control for Reasoning Models",
+      "link": "https://arxiv.org/abs/2612.00480",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "9c6b7b68e128cea3ca4345d09ebd3dfa",
+      "title": "TrimData: Transfer-Aware Multimodal Data Selection",
+      "link": "https://arxiv.org/abs/2612.00496",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "6edb65130689ce71854def6217c3e41b",
+      "title": "Fact-Checking Evaluation Must be Ambiguity-Aware",
+      "link": "https://arxiv.org/abs/2612.00503",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "2437dc79d907da8e1ca3a772fb31ae47",
+      "title": "PE-SHAP: Causally Interpretable Path-Wise Shapley Explanations",
+      "link": "https://arxiv.org/abs/2612.00527",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "f7f1a1a86b7e33c490144813d98aa094",
+      "title": "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work",
+      "link": "https://arxiv.org/abs/2612.00544",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "972b3805b45234f6ead587142a68e8ca",
+      "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
+      "link": "https://arxiv.org/abs/2612.00565",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "2c825e2d38e0651a8ad743b5ade5c486",
+      "title": "Zero-Data On-Policy Self-Evolution of Large Language Models",
+      "link": "https://arxiv.org/abs/2612.00577",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "e2841c104c8e6ea99227fdd82b774074",
+      "title": "Benchmarking Continual Learning in Orchestration Agents",
+      "link": "https://arxiv.org/abs/2612.00604",
+      "summary": "",
+      "published_at": "2026-12-02T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "1a86943abdd01269b95187cea4ab3f0e",
+      "title": "10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, nexos.ai and 5 More Ranked",
+      "link": "https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/",
+      "summary": "Marktechpost ranks the 10 best AI gateways for 2026. We compare Bifrost, Portkey, LiteLLM, Kong, TrueFoundry, Cloudflare, Vercel, OpenRouter and Orq.ai on latency, pricing, licensing, governance and deployment. The post 10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, nexos.ai and 5 More Ranked appeared first on MarkTechPost .",
+      "published_at": "2026-12-02T04:34:56+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "13afffca140ccff00493c7eba3182331",
+      "title": "Bringing dots to more people in ChatGPT",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "summary": "",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "source": "OpenAI News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "a70d29c8fa1245ead7fd06e248881663",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "summary": "",
+      "published_at": "2026-12-01T23:45:58+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "bf4c125ea587f103b5f4ae7dc0578dc3",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "summary": "",
+      "published_at": "2026-12-01T23:25:16+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "40bb39344981649d9578bdef6af0de62",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI [&#8230;]",
+      "published_at": "2026-12-01T22:15:33+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "6e89619b5ef5aadb318fda7787d8b57a",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "summary": "",
+      "published_at": "2026-12-01T21:31:12+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "799ab60a19a5002579b258eab160c574",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "summary": "",
+      "published_at": "2026-12-01T21:21:29+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "a76c17608071a3d2e1a60547f4da6cea",
+      "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+      "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+      "summary": "",
+      "published_at": "2026-12-01T21:12:55+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "679c86b9c893bdf43643e3d77837fb21",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the [&#8230;]",
+      "published_at": "2026-12-01T21:07:43+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "415903ea6e6bed6cb986355f7550d8dc",
       "title": "There’s a lot of open-source robotics data all of a sudden",
@@ -90,17 +772,6 @@
       "body_preview": ""
     },
     {
-      "id": "5c4cd1c8713e2d85de6946d9ef0a6a72",
-      "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
-      "link": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
-      "summary": "",
-      "published_at": "2026-12-01T18:19:21+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "4112f72240f003b21cb10354457398d6",
       "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
       "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
@@ -129,17 +800,6 @@
       "summary": "",
       "published_at": "2026-12-01T17:15:52+00:00",
       "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "2e156fc363a539b7bbd8615293bb2b44",
-      "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
-      "link": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
-      "summary": "",
-      "published_at": "2026-12-01T17:08:05+00:00",
-      "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
       "body_preview": ""
@@ -196,28 +856,6 @@
       "published_at": "2026-12-01T16:01:24+00:00",
       "source": "TechCrunch AI",
       "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "a35947d46c733c2644b6ab47a8f6ac4e",
-      "title": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
-      "link": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/",
-      "summary": "",
-      "published_at": "2026-12-01T16:01:18+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "deede89d894e3d7e5d7cf5b553e5bf5a",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "summary": "",
-      "published_at": "2026-12-01T15:56:55+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
       "importance": "medium",
       "body_preview": ""
     },
@@ -288,17 +926,6 @@
       "body_preview": ""
     },
     {
-      "id": "d80d6e315ed439e7f26488d93b6a68e0",
-      "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
-      "link": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
-      "summary": "",
-      "published_at": "2026-12-01T13:29:36+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "c64e86780b3290d3b8e0d5f6c868cfbe",
       "title": "Securing the enterprise with AI detection and response",
       "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
@@ -310,28 +937,6 @@
       "body_preview": ""
     },
     {
-      "id": "d598468abcdfddb937f14bea8da5b3d8",
-      "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
-      "link": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
-      "summary": "",
-      "published_at": "2026-12-01T12:31:34+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "386b3f13444c3210dc830060d5ee73f9",
-      "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
-      "link": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
-      "summary": "",
-      "published_at": "2026-12-01T12:28:12+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "a4d41fb6acb66f0db2e63cf57272ee4a",
       "title": "Raising the stakes for enterprise networks with AI modernization",
       "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
@@ -340,28 +945,6 @@
       "source": "MIT Technology Review AI",
       "category": "analysis",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "c772a30f8c95d3de67b00e4476dfa8f3",
-      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
-      "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-      "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure [&#8230;]",
-      "published_at": "2026-12-01T11:48:41+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "44db69d8a5001a554f8f242ac050f2cd",
-      "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
-      "link": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
-      "summary": "",
-      "published_at": "2026-12-01T10:37:11+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
       "body_preview": ""
     },
     {
@@ -420,347 +1003,6 @@
       "body_preview": ""
     },
     {
-      "id": "008f50f6f93ad097cf301a1056ce58bb",
-      "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
-      "link": "https://arxiv.org/abs/2611.38066",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "3926dbc57c68f1363fe47690d061d940",
-      "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
-      "link": "https://arxiv.org/abs/2611.38092",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "93c8f631dcb610fbef864dbef1fba8c9",
-      "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
-      "link": "https://arxiv.org/abs/2611.38105",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "fb31586b6936e50740c560e356d52f39",
-      "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
-      "link": "https://arxiv.org/abs/2611.38107",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "cbb54767873e5f3218d334b4af32a79e",
-      "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
-      "link": "https://arxiv.org/abs/2611.38108",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "f70085bc42a1c2ce0a10b8e70618d706",
-      "title": "Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL",
-      "link": "https://arxiv.org/abs/2611.38183",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "88dc6addb29f09951688f1be364be1c8",
-      "title": "Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models",
-      "link": "https://arxiv.org/abs/2611.38190",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "8159b09f1dd4e6b654b2c90721ba403c",
-      "title": "Contingency Planning with Latent World Models under Irreversible Outcomes",
-      "link": "https://arxiv.org/abs/2611.38195",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "08c806a5a3ff604340d831d039ca087a",
-      "title": "What Is a Simulated Respondent Worth? Stretching Survey Budgets with Language Models",
-      "link": "https://arxiv.org/abs/2611.38214",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "7d9c078f49e563aa48af01c3ffb598f5",
-      "title": "TesseraKV: KV Paging via Co-retrieval",
-      "link": "https://arxiv.org/abs/2611.38220",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "e7c4cc7756dbc59a0ea390038698bcda",
-      "title": "Does Representation Matching Make Refusal Harder to Ablate? A Controlled Study of Iterated Linear Attacks",
-      "link": "https://arxiv.org/abs/2611.38228",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "5fafabe335a2f447666325cbf095d8b2",
-      "title": "Similar patients make language models predict death less often, not better",
-      "link": "https://arxiv.org/abs/2611.38231",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "4e0fe4e865ad9eea4c8e8ac6df73bdce",
-      "title": "LookAheadOPD: Progress-Guided On-Policy Distillation for Agentic Tasks",
-      "link": "https://arxiv.org/abs/2611.38242",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "98708dccfc3aff84279572af33961d52",
-      "title": "From Scientific Controversies to Structured Understandings: Reflective Analysis in Artificial Intelligence, Cognitive Science, and Computing",
-      "link": "https://arxiv.org/abs/2611.38269",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "736990481f7ce07c589bdecfcaf0347e",
-      "title": "Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting",
-      "link": "https://arxiv.org/abs/2611.38273",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "bde7675b8fb5bce7a47ed5b7bd6a56b5",
-      "title": "LLM Judges Can Encode More About Summary Quality Than Their Scores Report",
-      "link": "https://arxiv.org/abs/2611.38282",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "da34cf7697d4a39a7ab7e75802d7b2eb",
-      "title": "RSI-Atlas: From Paper Chains to Verified Research Steps",
-      "link": "https://arxiv.org/abs/2611.38294",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "957dce0efbbe05096d01cd1982d1bff9",
-      "title": "Steering Multistakeholder Negotiations Towards a Balanced Solution with LLM Agents: A Food Safety Case Study",
-      "link": "https://arxiv.org/abs/2611.38305",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "40871554e04599a716abe26ce2634125",
-      "title": "Searching Beyond the Data: Value-Function Exploitation and the Cost of Staying on Support in MOBA Drafting",
-      "link": "https://arxiv.org/abs/2611.38323",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "2f64505d91c98baf4d1ba3a973c67f3d",
-      "title": "Drafting for the Players: Player-Aware Values and Proposals for MOBA Draft Search",
-      "link": "https://arxiv.org/abs/2611.38325",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "1f71c98df1e5b5787f5a498af3689cca",
-      "title": "Generative AI and Advanced Analytics for Financial Modeling, Valuation and Strategic Decision-Making",
-      "link": "https://arxiv.org/abs/2611.38337",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "32866fe408859837ca724f1db9848f9e",
-      "title": "Model Internals Speak Volumes: J-Lens Loudness Predicts Decodability",
-      "link": "https://arxiv.org/abs/2611.38349",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "818ab41f10ef29d3e46e7f9e3fc85c10",
-      "title": "VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for Autonomous Research",
-      "link": "https://arxiv.org/abs/2611.38363",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "59819db4f4c4f217b1d314749f4c5097",
-      "title": "Margin-Gated Cascade Reranking: Does Per-Query Depth Selection Beat a Fixed Top-k?",
-      "link": "https://arxiv.org/abs/2611.38368",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "513198056905a6738888b0496ce1745e",
-      "title": "Interpretable EEG Microstates: Improving Modified K-Means Temporal Dynamics with a Recurrent, Person-Specific Variational Deep Embedding",
-      "link": "https://arxiv.org/abs/2611.38379",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "5f2542966c19bbb32b27bcdbe7c02cdd",
-      "title": "What Compact MoE Models Reveal About Coding Harnesses",
-      "link": "https://arxiv.org/abs/2611.38385",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "1063af9a01331822e254fc98ee56130f",
-      "title": "Verification Beats Voting, If the Verifier Is Stronger: Gold-Free Answer Selection Without Re-Solving",
-      "link": "https://arxiv.org/abs/2611.38395",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "5652d3d0245c254a12843f15723aa239",
-      "title": "Prompt changes that raise individual-level agreement in language model survey simulations can worsen distributional fit",
-      "link": "https://arxiv.org/abs/2611.38418",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "1bf81c406e86eea8281cee7d10f9c388",
-      "title": "Wait...what was I doing? A Case Analysis of How Compaction Methods Shape a Coding Agent's Continuity in Task and Metacognitive Stance",
-      "link": "https://arxiv.org/abs/2611.38421",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "73dab4f1d748dd5d9db80f8ee55834af",
-      "title": "FireGround: Benchmarking Embodied Decision-Making in Dynamic Residential Fires",
-      "link": "https://arxiv.org/abs/2611.38438",
-      "summary": "",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "af3d9230bfe10cfd7dc88734cecdcacd",
-      "title": "Anthropic says its AI hasn’t broken current encryption standards",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including [&#8230;]",
-      "published_at": "2026-11-30T23:06:28+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "8b180e842b35ea592cbaa7de82a60939",
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
@@ -768,50 +1010,6 @@
       "published_at": "2026-11-30T22:15:02+00:00",
       "source": "Hugging Face Blog",
       "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "c43b8b45f63ec496367ef2cb99f20786",
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "summary": "",
-      "published_at": "2026-11-30T21:17:40+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "b511858939be156c06a71c0316bdce7d",
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to [&#8230;]",
-      "published_at": "2026-11-30T20:32:52+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "a5d3cfc64106b4dfd551e75aecffdafc",
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "summary": "",
-      "published_at": "2026-11-30T20:09:28+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "be953b746af86a2e365dde5c17a139bd",
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [&#8230;]",
-      "published_at": "2026-11-30T19:14:07+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
       "importance": "medium",
       "body_preview": ""
     },
@@ -838,28 +1036,6 @@
       "body_preview": ""
     },
     {
-      "id": "110951de79c60fbb3c895115fe57aca7",
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "summary": "",
-      "published_at": "2026-11-30T17:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "02cc73d597d118bf8e7cc8ccb8ee35f6",
-      "title": "Google backtracks on controversial AI training policy",
-      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "summary": "",
-      "published_at": "2026-11-30T16:44:41+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "deb9ad5911c8aa3c9be4c78fedbebb1d",
       "title": "Here’s what you need to know about AI’s potential threat to encryption",
       "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
@@ -868,61 +1044,6 @@
       "source": "MIT Technology Review AI",
       "category": "analysis",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "3859730e37350775a35abc5bc88fd3aa",
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "summary": "",
-      "published_at": "2026-11-30T16:15:45+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "980d7b13feb0d9e78e734b6af31a3984",
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "summary": "",
-      "published_at": "2026-11-30T15:59:45+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "020c918d6bfa00d66ff742119e9be05a",
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "summary": "",
-      "published_at": "2026-11-30T15:45:19+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "e7793a8878a11818f4c34e612352e510",
-      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-      "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that [&#8230;]",
-      "published_at": "2026-11-30T15:15:41+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "c70766e842276ca426a9b40042d47f8d",
-      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. [&#8230;]",
-      "published_at": "2026-11-30T15:10:04+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
       "body_preview": ""
     },
     {
@@ -937,17 +1058,6 @@
       "body_preview": ""
     },
     {
-      "id": "e8681757f4c45b642c383138429701bb",
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "summary": "",
-      "published_at": "2026-11-30T15:05:53+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "5878ed5f9c990fdb71b17d0a61e24e83",
       "title": "We're rolling out a new model training control for Search Services History.",
       "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
@@ -956,17 +1066,6 @@
       "source": "Google AI Blog",
       "category": "company",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "0739004759d60842b73f121f9d989758",
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "summary": "",
-      "published_at": "2026-11-30T14:23:06+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
       "body_preview": ""
     },
     {
@@ -1047,50 +1146,6 @@
       "body_preview": ""
     },
     {
-      "id": "70169016d585761e8a1c12ad794bb3f7",
-      "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
-      "link": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
-      "summary": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page. The post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs appeared first on MarkTechPost .",
-      "published_at": "2026-11-29T05:22:39+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "009ef1d227ed1942c696a6f949625422",
-      "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
-      "link": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
-      "summary": "Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed. The post Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token appeared first on MarkTechPost .",
-      "published_at": "2026-11-28T09:45:33+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "3fe2c75bb3fa3fadd81cb4fe6adb911b",
-      "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
-      "link": "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/",
-      "summary": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in The post nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in appeared first on MarkTechPost .",
-      "published_at": "2026-11-27T03:43:35+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "4727aa611d8a77f7c154b3d5dccc4fca",
-      "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
-      "link": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
-      "summary": "Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs. Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory and lifting 64K serving throughput by up to 81%. The post Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target&#8217;s Sparse KV Cache appeared first on MarkTechPost .",
-      "published_at": "2026-11-27T03:31:30+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "67758e55ae854b3164f474343cfb2923",
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "link": "https://huggingface.co/blog/video-trainium3",
@@ -1098,17 +1153,6 @@
       "published_at": "2026-11-27T00:00:00+00:00",
       "source": "Hugging Face Blog",
       "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "a371ecf4c8cf5641c04c7ff1b6c7f109",
-      "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
-      "link": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/",
-      "summary": "Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano. It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2. The post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on MarkTechPost .",
-      "published_at": "2026-11-26T22:06:40+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
       "importance": "medium",
       "body_preview": ""
     },
@@ -1146,17 +1190,6 @@
       "body_preview": ""
     },
     {
-      "id": "b08181c7bf8ae02ae506a0142899f14f",
-      "title": "ByteDance Researchers Open-Sources Laminar, an Async Reinforcement Learning RL Post-Training Framework",
-      "link": "https://www.marktechpost.com/2026/11/24/bytedance-seed-laminar-async-rl-post-training-framework/",
-      "summary": "Laminar is an open-source asynchronous RL post-training framework from HKU and ByteDance Seed researchers. It decouples rollout, training and weight sync, and lifted Qwen3-Coder-30B-A3B to 52.2% on SWE-bench Verified. The post ByteDance Researchers Open-Sources Laminar, an Async Reinforcement Learning RL Post-Training Framework appeared first on MarkTechPost .",
-      "published_at": "2026-11-25T05:42:05+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "a21569750d582a124d134153b799708f",
       "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
       "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -1164,17 +1197,6 @@
       "published_at": "2026-11-25T00:00:00+00:00",
       "source": "Hugging Face Blog",
       "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "0592ae5ce0712cd28efacf8ac0ad68ff",
-      "title": "Meet Facebook’s Your Algorithm: How Meta Turns Plain-Language Preferences Into Ranking",
-      "link": "https://www.marktechpost.com/2026/11/24/meta-facebook-your-algorithm-llm-recommendations/",
-      "summary": "Meta's engineering team explains how Facebook's Your Algorithm turns plain-language interests into ranking signals for Feed and Reels, using LLM validation, 4 retrieval sources, layered filtering and a fine-tuned LLM reranker. The post Meet Facebook&#8217;s Your Algorithm: How Meta Turns Plain-Language Preferences Into Ranking appeared first on MarkTechPost .",
-      "published_at": "2026-11-24T23:06:17+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
       "importance": "medium",
       "body_preview": ""
     },
@@ -1223,9 +1245,9 @@
       "body_preview": ""
     },
     {
-      "id": "41195001165e30e2693db6c915e48d75",
-      "title": "How Intentful uses dots to make more time for growth",
-      "link": "https://openai.com/business/customer-stories/intentful-dots",
+      "id": "ad92d64fdcaadd7a4d608c5e6274f651",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "link": "https://openai.com/business/customer-stories/ifood",
       "summary": "",
       "published_at": "2026-11-24T00:00:00+00:00",
       "source": "OpenAI News",
@@ -1245,9 +1267,9 @@
       "body_preview": ""
     },
     {
-      "id": "ad92d64fdcaadd7a4d608c5e6274f651",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "link": "https://openai.com/business/customer-stories/ifood",
+      "id": "41195001165e30e2693db6c915e48d75",
+      "title": "How Intentful uses dots to make more time for growth",
+      "link": "https://openai.com/business/customer-stories/intentful-dots",
       "summary": "",
       "published_at": "2026-11-24T00:00:00+00:00",
       "source": "OpenAI News",
@@ -1454,9 +1476,9 @@
       "body_preview": ""
     },
     {
-      "id": "d5aa0fc3ff88b7ac9848907de60e3118",
-      "title": "Explore the Codex Security Plugin",
-      "link": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "id": "140ea2224047289a82bbabfe50866fdb",
+      "title": "Get started with Daybreak Blue",
+      "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
       "summary": "",
       "published_at": "2026-11-19T00:00:00+00:00",
       "source": "OpenAI News",
@@ -1465,9 +1487,9 @@
       "body_preview": ""
     },
     {
-      "id": "140ea2224047289a82bbabfe50866fdb",
-      "title": "Get started with Daybreak Blue",
-      "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "id": "d5aa0fc3ff88b7ac9848907de60e3118",
+      "title": "Explore the Codex Security Plugin",
+      "link": "https://openai.com/business/learn/codex-security-plugin-demo",
       "summary": "",
       "published_at": "2026-11-19T00:00:00+00:00",
       "source": "OpenAI News",
@@ -1531,105 +1553,6 @@
       "body_preview": ""
     },
     {
-      "id": "bb0600c2ef885c34363aa6f2aca4a76e",
-      "title": "The Silent Consensus",
-      "link": "https://openai.com/index/the-silent-consensus",
-      "summary": "",
-      "published_at": "2026-11-18T10:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "12f8134f450381e05e7417e6a0a72271",
-      "title": "Research acceleration: The jagged frontier",
-      "link": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "summary": "",
-      "published_at": "2026-11-18T08:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "f296694cbd90fa5dedfbc9fc7d9d0a54",
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "link": "https://openai.com/business/customer-stories/sumitomo-life",
-      "summary": "",
-      "published_at": "2026-11-18T08:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "948b0d3976f00fdcd27bb9f72f5a4cf7",
-      "title": "Inside the Codex sandbox",
-      "link": "https://openai.com/index/inside-the-codex-sandbox",
-      "summary": "",
-      "published_at": "2026-11-18T08:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "291e62b44a8d9925df681d450d946b73",
-      "title": "Managing frontier AI risk: From training to deployment",
-      "link": "https://openai.com/index/managing-frontier-ai-risk",
-      "summary": "",
-      "published_at": "2026-11-18T06:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "d36f017b2f7b277eae3565f01083aa03",
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "link": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "summary": "",
-      "published_at": "2026-11-18T00:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "109306e4d1b2f58f803eb3922c800cbb",
-      "title": "Advancing chip design with OpenAI models",
-      "link": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "summary": "",
-      "published_at": "2026-11-18T00:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "4930c115b9dbdcf76a8c5075db5a1089",
-      "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-      "link": "https://huggingface.co/blog/moe-expert-streaming",
-      "summary": "",
-      "published_at": "2026-11-18T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "563763c7adf565f4fad2eaa651767759",
-      "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-      "link": "https://huggingface.co/blog/rumble-2-flash",
-      "summary": "",
-      "published_at": "2026-11-18T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "8ed89e752955c135eab5bfced41ed7a6",
       "title": "Anthropic files S-1 with the",
       "link": "https://www.anthropic.com/news/s1-sec",
@@ -1650,6 +1573,83 @@
       "category": "company",
       "importance": "high",
       "body_preview": "Today, we’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new wholly owned entity with a structure that increases the stake as the company grows. Subject to stockholder approval, 5% of Anthropic’s shares will be committed today, with an additional 2% added at the board’s discretion for every 50% increase in the company’s value above a set baseline. As a public benefit corporation, most of our work in pursuit of our mission takes place inside the company: research relevant to AI safety and interpretability; applied biomedical research; discounts on Claude f"
+    },
+    {
+      "id": "971c7d74960cee7e47bdf9b004148b2d",
+      "title": "Announcements",
+      "link": "https://www.anthropic.com/news/announcements",
+      "summary": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by…",
+      "published_at": "",
+      "source": "Anthropic News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price. Nov 20, 2026 Nov 20, 2026 Anthropic announces"
+    },
+    {
+      "id": "7a2d67d6348cd049a5ef68556f9ee532",
+      "title": "Features",
+      "link": "https://www.anthropic.com/news/features",
+      "summary": "The Situation Report A rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible. Sep 21, 2026 Sep 21, 2026 The Situation Report A rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible. The Situation Report A rare Ebola…",
+      "published_at": "",
+      "source": "Anthropic News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": "The Situation Report A rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible. Sep 21, 2026 Sep 21, 2026 The Situation Report A rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible. The Situation Report A rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible. The Situation Report A rare Ebola strain is spreading in the DRC"
+    },
+    {
+      "id": "0518a8882ed9a1d90650d8a5fa1bb636",
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’",
+      "link": "https://www.anthropic.com/news/ipo-close",
+      "summary": "option to purchase additional shares, and closing of concurrent private placement",
+      "published_at": "",
+      "source": "Anthropic News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price. The offering consisted of 1,103,351,354 shares sold by Anthropic and 23,648,646 shares sold by certain selling stockholders. The aggregate gross proceeds from the offering, before deducting underwriting discounts and commiss"
+    },
+    {
+      "id": "6bc1c5bac0957cf3c35af65b81faf75a",
+      "title": "Anthropic prices initial public offering",
+      "link": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "summary": "Today Anthropic, PBC priced its initial public offering of its Class A common stock at $83.00 per share. The offering consists of 980,000,000 shares of Class A common stock, 956,351,354 of which are being sold by Anthropic and 23,648,646 of which are being sold by certain selling stockholders. Anthropic will not receive any proceeds from the sale of shares by the selling stockholders. The shares…",
+      "published_at": "",
+      "source": "Anthropic News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": "Today Anthropic, PBC priced its initial public offering of its Class A common stock at $83.00 per share. The offering consists of 980,000,000 shares of Class A common stock, 956,351,354 of which are being sold by Anthropic and 23,648,646 of which are being sold by certain selling stockholders. Anthropic will not receive any proceeds from the sale of shares by the selling stockholders. The shares are expected to begin trading on the Nasdaq Global Select Market on November 19, 2026 under the symbol “ANT.” The offering is expected to close on November 20, 2026, subject to the satisfaction of cust"
+    },
+    {
+      "id": "a7efe451b9b2146f13ab7493239ec205",
+      "title": "Anthropic launches roadshow for proposed initial public offering",
+      "link": "https://www.anthropic.com/news/roadshow-launch",
+      "summary": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock. The proposed offering consists of 825,000,000 shares of Class A common stock. Of these, 801,351,354 shares are being offered by Anthropic and 23,648,646 shares are being offered by certain existing stockholders. Anthropic will not receive any proceeds from the sale of shares by the…",
+      "published_at": "",
+      "source": "Anthropic News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock. The proposed offering consists of 825,000,000 shares of Class A common stock. Of these, 801,351,354 shares are being offered by Anthropic and 23,648,646 shares are being offered by certain existing stockholders. Anthropic will not receive any proceeds from the sale of shares by the selling stockholders. Anthropic also expects to grant the underwriters a 30-day option to purchase up to an additional 123,750,000 shares of its Class A common stock. The initial public offering price is "
+    },
+    {
+      "id": "81c32e0915f1c845affab9621d2e5049",
+      "title": "AI for Science expands to foundations and research institutions",
+      "link": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+      "summary": "01 Science funders and societies We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program , which gives free Claude credits to researchers working on high-impact scientific projects. We started the AI for Science program in May 2025 with the belief that AI could significantly speed…",
+      "published_at": "",
+      "source": "Anthropic News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": "01 Science funders and societies We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program , which gives free Claude credits to researchers working on high-impact scientific projects. We started the AI for Science program in May 2025 with the belief that AI could significantly speed up scientific progress. Our goal is to increase access to AI tools and resources to enable researchers to deepen and expand their own scientific work. (Over the last few months, we’ve also launched ou"
+    },
+    {
+      "id": "cb00e62170309e9835e8df11bf0ee94a",
+      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+      "link": "https://www.anthropic.com/news/expanding-partnership-gsa",
+      "summary": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API. For the first time, the discount applies across every product surface, including when agencies buy from us directly today and through cloud providers in the coming months. The discount…",
+      "published_at": "",
+      "source": "Anthropic News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API. For the first time, the discount applies across every product surface, including when agencies buy from us directly today and through cloud providers in the coming months. The discount also extends to state, local, tribal and territorial governments. We are also launching a dedicated program to help agencies implement and make the most of their Claude use. These programs are commonl"
     }
   ],
   "milestones": []
