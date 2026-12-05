@@ -1,6 +1,72 @@
 {
-  "generated_at": "2026-12-05T17:41:40.755486+00:00",
+  "generated_at": "2026-12-05T23:29:17.428445+00:00",
   "articles": [
+    {
+      "id": "b167ccdcd211042e2599a6ac98517655",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
+      "published_at": "2026-12-05T22:46:47+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "07e13467f7df7865dd590b23a667139e",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "",
+      "published_at": "2026-12-05T20:22:40+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "74bcec00b0175993942121b95f9b7f6c",
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+      "summary": "",
+      "published_at": "2026-12-05T20:04:56+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "06815c13c6b559523ef761a9fbbffaa1",
+      "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+      "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+      "summary": "",
+      "published_at": "2026-12-05T20:00:14+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "5eed9a595174961201ff6e63e299c6b6",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
+      "published_at": "2026-12-05T19:49:32+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "924e096c5b842d0c02927438feb7af19",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "",
+      "published_at": "2026-12-05T18:51:03+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "02c0d570509aef29f4614dff1d8a0fbd",
       "title": "Jensen Huang does not recall",
@@ -123,6 +189,17 @@
       "body_preview": ""
     },
     {
+      "id": "865643ad7257e4139039f253bd4cddf1",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "source": "OpenAI News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
       "id": "d42cae6bc99b7c12f43dce5524fcafdc",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
@@ -167,17 +244,6 @@
       "body_preview": ""
     },
     {
-      "id": "bfe67b5901bc644d2566323636657a86",
-      "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
-      "link": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
-      "summary": "",
-      "published_at": "2026-12-04T19:11:44+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "ac5f89bff6d9cf5bb6d33029322c8109",
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
       "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
@@ -196,17 +262,6 @@
       "published_at": "2026-12-04T18:45:03+00:00",
       "source": "The Verge AI",
       "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "7737ce8e4d91c0f4613cb4e436622696",
-      "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
-      "link": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
-      "summary": "",
-      "published_at": "2026-12-04T17:56:52+00:00",
-      "source": "The Decoder",
-      "category": "industry",
       "importance": "medium",
       "body_preview": ""
     },
@@ -442,17 +497,6 @@
       "body_preview": ""
     },
     {
-      "id": "c2e9576dbb27077444928b9576333c3d",
-      "title": "My AI shopping agent failed me on Black Friday",
-      "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves [&#8230;]",
-      "published_at": "2026-12-03T17:42:52+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "baeabaf8c80687614fb23f9f641a79ab",
       "title": "‘The board did not ask me to leave,’ Jensen Huang says",
       "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
@@ -460,17 +504,6 @@
       "published_at": "2026-12-03T17:36:34+00:00",
       "source": "TechCrunch AI",
       "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "df2bfafc75ebd24505599b1bf32197a4",
-      "title": "LinkedIn still has a ton of AI posts",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-      "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on [&#8230;]",
-      "published_at": "2026-12-03T17:30:05+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
       "importance": "medium",
       "body_preview": ""
     },
@@ -658,28 +691,6 @@
       "published_at": "2026-12-03T05:01:31+00:00",
       "source": "Hugging Face Blog",
       "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "b138a3d10a80ceb8108dd858f3978eb8",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "summary": "",
-      "published_at": "2026-12-03T02:10:36+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "e8f296a3be4bfd5529502375708b888e",
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "summary": "",
-      "published_at": "2026-12-02T20:46:53+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
       "importance": "medium",
       "body_preview": ""
     },
@@ -1135,9 +1146,9 @@
       "body_preview": ""
     },
     {
-      "id": "41195001165e30e2693db6c915e48d75",
-      "title": "How Intentful uses dots to make more time for growth",
-      "link": "https://openai.com/business/customer-stories/intentful-dots",
+      "id": "ad92d64fdcaadd7a4d608c5e6274f651",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "link": "https://openai.com/business/customer-stories/ifood",
       "summary": "",
       "published_at": "2026-11-24T00:00:00+00:00",
       "source": "OpenAI News",
@@ -1157,9 +1168,9 @@
       "body_preview": ""
     },
     {
-      "id": "ad92d64fdcaadd7a4d608c5e6274f651",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "link": "https://openai.com/business/customer-stories/ifood",
+      "id": "41195001165e30e2693db6c915e48d75",
+      "title": "How Intentful uses dots to make more time for growth",
+      "link": "https://openai.com/business/customer-stories/intentful-dots",
       "summary": "",
       "published_at": "2026-11-24T00:00:00+00:00",
       "source": "OpenAI News",
