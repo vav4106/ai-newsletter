@@ -1,6 +1,72 @@
 {
-  "generated_at": "2026-12-04T18:24:26.249422+00:00",
+  "generated_at": "2026-12-05T01:07:36.940875+00:00",
   "articles": [
+    {
+      "id": "39b36b14b1213b69bfe9d302d16ace79",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "",
+      "published_at": "2026-12-05T00:14:47+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "e3b32a455b1ae498439bfb4e58507afa",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "",
+      "published_at": "2026-12-04T22:07:35+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "9f1b2cfc182d9b2cef74a36119c88207",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "summary": "",
+      "published_at": "2026-12-04T21:02:42+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "bfe67b5901bc644d2566323636657a86",
+      "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+      "link": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+      "summary": "",
+      "published_at": "2026-12-04T19:11:44+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "ac5f89bff6d9cf5bb6d33029322c8109",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "summary": "",
+      "published_at": "2026-12-04T18:52:15+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "d6bbbf3df1f456afdbdca1f69a498e43",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [&#8230;]",
+      "published_at": "2026-12-04T18:45:03+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "7737ce8e4d91c0f4613cb4e436622696",
       "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
@@ -552,6 +618,17 @@
       "body_preview": ""
     },
     {
+      "id": "4c12410a28d221ec766dad712d7ca898",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "source": "OpenAI News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
       "id": "41e6c49c6fa554b61d747d72c0d65b89",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "link": "https://huggingface.co/blog/qwen4",
@@ -591,17 +668,6 @@
       "summary": "",
       "published_at": "2026-12-03T22:22:38+00:00",
       "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "07193d430b0e40d0c5671b5c5a4cc4e6",
-      "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
-      "link": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
-      "summary": "",
-      "published_at": "2026-12-03T20:52:29+00:00",
-      "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
       "body_preview": ""
@@ -779,17 +845,6 @@
       "published_at": "2026-12-03T15:17:42+00:00",
       "source": "TechCrunch AI",
       "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "e399e71ad4a9590539c51b7eae43838b",
-      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk. The joint [&#8230;]",
-      "published_at": "2026-12-03T15:16:24+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
       "importance": "medium",
       "body_preview": ""
     },
@@ -981,28 +1036,6 @@
       "body_preview": ""
     },
     {
-      "id": "67ff10ef4ba8ef398b04bf8d1bfd2a0a",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "summary": "",
-      "published_at": "2026-12-02T16:55:23+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "d4c983a52bd63690db79d7fc542ed68e",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "summary": "",
-      "published_at": "2026-12-02T16:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "5c33aa8dba8ae271df924350edc56b53",
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
@@ -1014,17 +1047,6 @@
       "body_preview": ""
     },
     {
-      "id": "9e02ee3d3354dad67497d94289f4faae",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "summary": "",
-      "published_at": "2026-12-02T14:35:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "76a8694e21915d01acdcbcab0048813a",
       "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
       "link": "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/",
@@ -1032,17 +1054,6 @@
       "published_at": "2026-12-02T14:24:20+00:00",
       "source": "MarkTechPost",
       "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "1713c4f84557b65047ffdb5339e53936",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "summary": "",
-      "published_at": "2026-12-02T14:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
       "importance": "medium",
       "body_preview": ""
     },
@@ -1091,9 +1102,9 @@
       "body_preview": ""
     },
     {
-      "id": "13afffca140ccff00493c7eba3182331",
-      "title": "Bringing dots to more people in ChatGPT",
-      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "id": "4188ee9330f151d9d1d83cb93165f340",
+      "title": "Momentic builds software tests that adapt as products change",
+      "link": "https://openai.com/business/customer-stories/momentic",
       "summary": "",
       "published_at": "2026-12-02T00:00:00+00:00",
       "source": "OpenAI News",
@@ -1102,9 +1113,9 @@
       "body_preview": ""
     },
     {
-      "id": "4188ee9330f151d9d1d83cb93165f340",
-      "title": "Momentic builds software tests that adapt as products change",
-      "link": "https://openai.com/business/customer-stories/momentic",
+      "id": "13afffca140ccff00493c7eba3182331",
+      "title": "Bringing dots to more people in ChatGPT",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "summary": "",
       "published_at": "2026-12-02T00:00:00+00:00",
       "source": "OpenAI News",
@@ -1454,9 +1465,9 @@
       "body_preview": ""
     },
     {
-      "id": "ad92d64fdcaadd7a4d608c5e6274f651",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "link": "https://openai.com/business/customer-stories/ifood",
+      "id": "41195001165e30e2693db6c915e48d75",
+      "title": "How Intentful uses dots to make more time for growth",
+      "link": "https://openai.com/business/customer-stories/intentful-dots",
       "summary": "",
       "published_at": "2026-11-24T00:00:00+00:00",
       "source": "OpenAI News",
@@ -1476,9 +1487,9 @@
       "body_preview": ""
     },
     {
-      "id": "41195001165e30e2693db6c915e48d75",
-      "title": "How Intentful uses dots to make more time for growth",
-      "link": "https://openai.com/business/customer-stories/intentful-dots",
+      "id": "ad92d64fdcaadd7a4d608c5e6274f651",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "link": "https://openai.com/business/customer-stories/ifood",
       "summary": "",
       "published_at": "2026-11-24T00:00:00+00:00",
       "source": "OpenAI News",
@@ -1639,17 +1650,6 @@
       "category": "company",
       "importance": "high",
       "body_preview": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price. The offering consisted of 1,103,351,354 shares sold by Anthropic and 23,648,646 shares sold by certain selling stockholders. The aggregate gross proceeds from the offering, before deducting underwriting discounts and commiss"
-    },
-    {
-      "id": "6bc1c5bac0957cf3c35af65b81faf75a",
-      "title": "Anthropic prices initial public offering",
-      "link": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-      "summary": "Today Anthropic, PBC priced its initial public offering of its Class A common stock at $83.00 per share. The offering consists of 980,000,000 shares of Class A common stock, 956,351,354 of which are being sold by Anthropic and 23,648,646 of which are being sold by certain selling stockholders. Anthropic will not receive any proceeds from the sale of shares by the selling stockholders. The shares…",
-      "published_at": "",
-      "source": "Anthropic News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": "Today Anthropic, PBC priced its initial public offering of its Class A common stock at $83.00 per share. The offering consists of 980,000,000 shares of Class A common stock, 956,351,354 of which are being sold by Anthropic and 23,648,646 of which are being sold by certain selling stockholders. Anthropic will not receive any proceeds from the sale of shares by the selling stockholders. The shares are expected to begin trading on the Nasdaq Global Select Market on November 19, 2026 under the symbol “ANT.” The offering is expected to close on November 20, 2026, subject to the satisfaction of cust"
     }
   ],
   "milestones": []
