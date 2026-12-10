@@ -1,6 +1,424 @@
 {
-  "generated_at": "2026-12-09T23:02:41.649472+00:00",
+  "generated_at": "2026-12-10T11:13:28.926848+00:00",
   "articles": [
+    {
+      "id": "ff2f6ed2269a020a99aede700885ad37",
+      "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+      "link": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+      "summary": "",
+      "published_at": "2026-12-10T09:27:12+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "b06cac33d8c6222e4d3511225b422e3e",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "summary": "",
+      "published_at": "2026-12-10T09:18:08+00:00",
+      "source": "Hugging Face Blog",
+      "category": "tools",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "0b1ef82883a112f7f0954c56719a3a8e",
+      "title": "Meta brings the foundation model approach behind modern AI to brain research",
+      "link": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+      "summary": "",
+      "published_at": "2026-12-10T08:32:45+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "cb05b725f78f15969206dc468c3859c2",
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "link": "https://arxiv.org/abs/2612.13797",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "9e05b9b9721a4a7f1966acd62cec7e4d",
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "link": "https://arxiv.org/abs/2612.13798",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "f9a06869bfc515cff5ed9b4a077873d5",
+      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "link": "https://arxiv.org/abs/2612.13814",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "801e35570c527f8a8984fdde05b98258",
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "link": "https://arxiv.org/abs/2612.13878",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "18b7aff11fc478d4440e57345a8a3902",
+      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "link": "https://arxiv.org/abs/2612.13894",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "b3b5d202ba220f9b52a43598ad71a5f5",
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "link": "https://arxiv.org/abs/2612.13901",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "9dd5df382caa2292dc2ed91e1d0c2fd8",
+      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "link": "https://arxiv.org/abs/2612.13924",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "3b88410f7b309f6256db07d6e7a911b3",
+      "title": "DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming",
+      "link": "https://arxiv.org/abs/2612.13959",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "5e123c04ba5df02999cca14df37218d6",
+      "title": "Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation",
+      "link": "https://arxiv.org/abs/2612.13965",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "ec7aec65df17d3e5cb0842e67327fdf6",
+      "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+      "link": "https://arxiv.org/abs/2612.13974",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "30be2df7b5c1425cb531ed1cdfb23f83",
+      "title": "RubricShift: How Observing Outputs Changes Visual Generation Evaluation",
+      "link": "https://arxiv.org/abs/2612.14003",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "c8708610c2ec73916b94852606c96eba",
+      "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+      "link": "https://arxiv.org/abs/2612.14029",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "f47944231512a879fb499e3ced9d59b1",
+      "title": "ParetoPush: Expanding the Accuracy-Efficiency Frontier of Search Agents Beyond Their Natural Rollouts",
+      "link": "https://arxiv.org/abs/2612.14034",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "e9e7e803d416aa62e167d074180670bc",
+      "title": "Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents",
+      "link": "https://arxiv.org/abs/2612.14069",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "0911c9afeb496fe2da0696d317740b37",
+      "title": "Creation Method of Komorebi Design Using Deep Learning and Evolutionary Algorithm",
+      "link": "https://arxiv.org/abs/2612.14083",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "591e921e18c01c53c0c01b80fd398c9d",
+      "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+      "link": "https://arxiv.org/abs/2612.14093",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "550fc13f0d825cd959bac1e774bad818",
+      "title": "Budget-Conditioned Operator Scheduling for Language Model Program Search",
+      "link": "https://arxiv.org/abs/2612.14209",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "0fbddca4ed276fdad1e196f1b2fd476f",
+      "title": "TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed",
+      "link": "https://arxiv.org/abs/2612.14219",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "9f4667437adfd938f1a9d7b852f5b21d",
+      "title": "CEPlace: Nonsmooth Global Placement via Collapse-Expand Alternation",
+      "link": "https://arxiv.org/abs/2612.14236",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "0c50a9635a337fc2b0042d9a6526701c",
+      "title": "Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models",
+      "link": "https://arxiv.org/abs/2612.14237",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "4f172f7f9a00631f56eee9904d64ed51",
+      "title": "ATLAS: Agentic Template-Centric Log Search for Interactive Root Cause Analysis",
+      "link": "https://arxiv.org/abs/2612.14245",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "02891d275dd8712895768709de8495ef",
+      "title": "Anymotion: A Dataset, Benchmark, and Baseline for Controllable Human Motion Editing",
+      "link": "https://arxiv.org/abs/2612.14282",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "5cc0c2feeffcc6fbad1651b23f767c50",
+      "title": "Layout Complexity Does Not Predict Extraction Loss: A Pre-Registered Test of a Routing Signal for Small and Large Language Models",
+      "link": "https://arxiv.org/abs/2612.14284",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "1d5ab759a93d62e042282cb29a59d80b",
+      "title": "Collision Avoidance Driving Behavior Reference Models (CA-DBRMs): An emerging safety tool for ADS researchers, developers and regulators",
+      "link": "https://arxiv.org/abs/2612.14304",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "d19d1d0aaed470aff8ee326dfd598298",
+      "title": "Perturbation-Prior Routing Regularization for Sparse Visual Expert Adapters",
+      "link": "https://arxiv.org/abs/2612.14334",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "0c51858fe723b7692624cb3e8473c378",
+      "title": "RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models",
+      "link": "https://arxiv.org/abs/2612.14342",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "04032a6c8e653d2e722acecce723ce1e",
+      "title": "GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding",
+      "link": "https://arxiv.org/abs/2612.14382",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "8489ec95b2184fd3e1efcb99311b1e68",
+      "title": "Adaptive Policy Orchestration Across Temporal Boundaries in BVR Air-Combat Simulation",
+      "link": "https://arxiv.org/abs/2612.14393",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "e3104bfa93cd49ce3f3506765ae56670",
+      "title": "HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV",
+      "link": "https://arxiv.org/abs/2612.14420",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "5863f493c18e7717459de94e93615e05",
+      "title": "SATO: A Scheduling Harness for Turning SOPs into Single-Worker Work Orders",
+      "link": "https://arxiv.org/abs/2612.14434",
+      "summary": "",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "importance": "low",
+      "body_preview": ""
+    },
+    {
+      "id": "76abb3cb3f3196c14062308699e289b1",
+      "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+      "link": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+      "summary": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53.8K tokens/s. The post MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed appeared first on MarkTechPost .",
+      "published_at": "2026-12-10T04:21:02+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "a584874a6040174c85756083418cce56",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "summary": "",
+      "published_at": "2026-12-10T02:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "855c1fed84e46381aa0ed848444538cf",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "summary": "",
+      "published_at": "2026-12-10T00:38:14+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "be144602ddd480d420ebabbbe673a988",
+      "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+      "link": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+      "summary": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and runs 8,120x real time on 1 H100. The post Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model appeared first on MarkTechPost .",
+      "published_at": "2026-12-09T23:43:06+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "577305d1000f352504d6fc72c88218c9",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [&#8230;]",
+      "published_at": "2026-12-09T23:19:04+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "a9c3f00381c8ad177c37ca518d885b42",
       "title": "Try your Google AI Ultra plan in eligible coding agents",
@@ -321,8 +739,8 @@
       "body_preview": ""
     },
     {
-      "id": "1e12c8a46b37afdd4e6bc43b5130dcf3",
-      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "id": "6cd47976a2e39dd3545dbcee9a738098",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
       "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
       "summary": "",
       "published_at": "2026-12-09T14:00:00+00:00",
@@ -398,336 +816,6 @@
       "body_preview": ""
     },
     {
-      "id": "69aa07d290732b55fa165efd96517f33",
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "link": "https://arxiv.org/abs/2612.11759",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "7d8a3b2c8fe9d7a80f875c1ba8e3ed5f",
-      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-      "link": "https://arxiv.org/abs/2612.11765",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "28687a936f431b8ea80f00a28c7d0b6b",
-      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-      "link": "https://arxiv.org/abs/2612.11766",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "d81f7df3ad9137af53d6faaa898fbee0",
-      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-      "link": "https://arxiv.org/abs/2612.11771",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "23335cd9e8eca456c4a4a1f8bc356203",
-      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
-      "link": "https://arxiv.org/abs/2612.11820",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "869fd0a21487f8eaa310af64f9e51a1c",
-      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-      "link": "https://arxiv.org/abs/2612.11826",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "3ee38c66881033b9bda1c0846dbfe3b5",
-      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
-      "link": "https://arxiv.org/abs/2612.11856",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "91170bfbdbf25d6b7b6e3865f8570bdb",
-      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
-      "link": "https://arxiv.org/abs/2612.11870",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "683e79a1217cc1b8c52833f78f4b74fd",
-      "title": "Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks",
-      "link": "https://arxiv.org/abs/2612.11929",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "6cce2e3d1d637d62f5d4924b902d1ed0",
-      "title": "NeuralOS: Exact Removal of Weight Programs by Deterministic Replay",
-      "link": "https://arxiv.org/abs/2612.11933",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "e27f0543579908c23e2341aa1d61cca4",
-      "title": "Debugging Tools for Reward Misalignment",
-      "link": "https://arxiv.org/abs/2612.11961",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "cc8763812f5e27bd8229a248a2541b75",
-      "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
-      "link": "https://arxiv.org/abs/2612.11965",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "cd517889d700c2ce0078084b192095a4",
-      "title": "One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models",
-      "link": "https://arxiv.org/abs/2612.11970",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "5997e8f73afa69b393dd240ad718cca4",
-      "title": "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
-      "link": "https://arxiv.org/abs/2612.11983",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "813f84cca44715452f34495e55c4a5ef",
-      "title": "AI Construct Lexis: A Network of Constructs and Measurement Instruments Used in AI Evaluation",
-      "link": "https://arxiv.org/abs/2612.11986",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "7b3ffd441a6a488743a3388ab5c9a252",
-      "title": "Laminar: Querying Biology at Any Scale with Tissue Embedding Fields",
-      "link": "https://arxiv.org/abs/2612.12003",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "52421f585078eae6a28b78122355d33f",
-      "title": "Hierarchical Capability Diagnosis: Threshold-Free Diagnosis of Multimodal LLMs from a Single Image",
-      "link": "https://arxiv.org/abs/2612.12011",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "d92061a973ea00970a1781aa94ce803c",
-      "title": "Acting on an Observational Log: Offline Reinforcement Learning Agents Cannot Identify What Their Actions Cause from the Log Alone",
-      "link": "https://arxiv.org/abs/2612.12016",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "2ad194ba8917ef92041f540be6daf200",
-      "title": "From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations",
-      "link": "https://arxiv.org/abs/2612.12036",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "65ebf669c0a273e1fe1642acfcd4ceff",
-      "title": "HybridSR: Efficiently Guiding Search-based Symbolic Regression",
-      "link": "https://arxiv.org/abs/2612.12051",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "d8090bc53e8e9ac6e187c3acbc637ae0",
-      "title": "Faithful Reconstruction of Spectral Line Features in Neural Codecs for Astronomical Foundation Models",
-      "link": "https://arxiv.org/abs/2612.12055",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "bb52183dbf2151e79d6ebfccab16d36c",
-      "title": "DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs",
-      "link": "https://arxiv.org/abs/2612.12067",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "be08ca8c9e29defb663e2b2633c6394d",
-      "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
-      "link": "https://arxiv.org/abs/2612.12108",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "fd5bd4390ec83f378d3cd3a25ec5e66a",
-      "title": "The MIT AI Systems Dataset: Environmental, Compute, and Workload Traces",
-      "link": "https://arxiv.org/abs/2612.12118",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "80bc65814f23a8028013640986c5b64b",
-      "title": "Decision Models Are Fast but Lenient Judges",
-      "link": "https://arxiv.org/abs/2612.12159",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "84dcfd6dee85a87738a8a9574ced33ae",
-      "title": "When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents",
-      "link": "https://arxiv.org/abs/2612.12163",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "f290a91bb355187de69424096bfb3d5b",
-      "title": "Content Clipping: Stabilizing Language-Model Training at the Data Source",
-      "link": "https://arxiv.org/abs/2612.12169",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "32fabec07a4193f5ee13dcb7244cf4a6",
-      "title": "BLADE: Block-Level Adaptive Mask Discovery with Error Compensation",
-      "link": "https://arxiv.org/abs/2612.12170",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "2c52b2dbb6dfa9f29933df0b7adca85b",
-      "title": "This Person Does Not Exist: Synthetic-Subject Augmentation for Cross-Subject EEG Decoding",
-      "link": "https://arxiv.org/abs/2612.12179",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
-      "id": "46d794bb07bfb677b9268c30b577a4ea",
-      "title": "Stress-Testing Plato's Key Across Training Corpora",
-      "link": "https://arxiv.org/abs/2612.12233",
-      "summary": "",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "importance": "low",
-      "body_preview": ""
-    },
-    {
       "id": "a8e880f2aa6c151b1c8b76ec1731f810",
       "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
       "link": "https://huggingface.co/blog/recall-eval",
@@ -794,17 +882,6 @@
       "body_preview": ""
     },
     {
-      "id": "c5cae6fa2a79a4570adcdee1b1a166f7",
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-      "summary": "",
-      "published_at": "2026-12-08T20:08:46+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "57936da10cf3f1c15428258be48f71e6",
       "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
       "link": "https://huggingface.co/blog/allenai/specter3",
@@ -812,17 +889,6 @@
       "published_at": "2026-12-08T20:06:21+00:00",
       "source": "Hugging Face Blog",
       "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "485fdcb32d5ab2aaee8fcfe814c4b0c9",
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "summary": "",
-      "published_at": "2026-12-08T19:45:07+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
       "importance": "medium",
       "body_preview": ""
     },
@@ -926,17 +992,6 @@
       "body_preview": ""
     },
     {
-      "id": "76ef02b651a089f87530de5d159a098e",
-      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-      "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-      "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest [&#8230;]",
-      "published_at": "2026-12-08T16:00:00+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "74ae5e2c0f2449a6e8e0f78a266020f5",
       "title": "Nano Banana 3 brings precise creative control to your images",
       "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
@@ -945,28 +1000,6 @@
       "source": "Google DeepMind",
       "category": "research",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "eae87faa8a71f6f4f809b182a4815e49",
-      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
-      "link": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
-      "summary": "",
-      "published_at": "2026-12-08T13:11:17+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "1c1a8b962d0f4692181a78a2e8417a96",
-      "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
-      "link": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
-      "summary": "",
-      "published_at": "2026-12-08T12:59:58+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
       "body_preview": ""
     },
     {
@@ -1201,17 +1234,6 @@
       "body_preview": ""
     },
     {
-      "id": "d9f4b769d8e60c271c842d8db16fad00",
-      "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
-      "link": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
-      "summary": "NVIDIA released CodonFM 5B and 5B-CDWT, two open 4.85B-parameter codon-level RNA models for mRNA design and variant scoring. The post NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model appeared first on MarkTechPost .",
-      "published_at": "2026-12-03T16:11:33+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "5ec7f554edc2830c167728c732502a19",
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "link": "https://openai.com/business/customer-stories/intuit",
@@ -1267,17 +1289,6 @@
       "body_preview": ""
     },
     {
-      "id": "5e465a5df3f755646f8fb26447a8613d",
-      "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
-      "link": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
-      "summary": "NVIDIA Kumo Engine is an Apache 2.0 Python and Rust engine that turns relational tables into an on-disk graph, samples time-correct neighborhoods from NVMe, and trains GNNs on billion-row enterprise data. The post NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases appeared first on MarkTechPost .",
-      "published_at": "2026-12-03T08:52:35+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "1969dbdbbd48be5db7624244b504685d",
       "title": "Pillsbury is rethinking access to its collective legal knowledge",
       "link": "https://openai.com/business/customer-stories/pillsbury",
@@ -1286,17 +1297,6 @@
       "source": "OpenAI News",
       "category": "company",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "6faab89046400f003a3f4fea7a6536cf",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "summary": "",
-      "published_at": "2026-12-03T05:01:31+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
       "body_preview": ""
     },
     {
@@ -1597,17 +1597,6 @@
       "body_preview": ""
     },
     {
-      "id": "deb21bb2d8b8fde29d8c81a98150bcd8",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "link": "https://huggingface.co/blog/training-swarms",
-      "summary": "",
-      "published_at": "2026-11-26T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "971c7d74960cee7e47bdf9b004148b2d",
       "title": "Announcements",
       "link": "https://www.anthropic.com/news/announcements",
@@ -1650,6 +1639,17 @@
       "category": "company",
       "importance": "high",
       "body_preview": "Joint statement on transition to post-quantum cryptography Dec 2, 2026 Dec 2, 2026 Joint statement on transition to post-quantum cryptography Joint statement on transition to post-quantum cryptography Joint statement on transition to post-quantum cryptography Introducing the Anthropic Cyber Mission We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on. Oct 8, 2026 Oct 8, 2026 Introducing the Anthropic Cyber Mission We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on. Introducin"
+    },
+    {
+      "id": "0518a8882ed9a1d90650d8a5fa1bb636",
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’",
+      "link": "https://www.anthropic.com/news/ipo-close",
+      "summary": "option to purchase additional shares, and closing of concurrent private placement",
+      "published_at": "",
+      "source": "Anthropic News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price. The offering consisted of 1,103,351,354 shares sold by Anthropic and 23,648,646 shares sold by certain selling stockholders. The aggregate gross proceeds from the offering, before deducting underwriting discounts and commiss"
     }
   ],
   "milestones": []
