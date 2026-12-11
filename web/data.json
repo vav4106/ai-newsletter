@@ -1,6 +1,402 @@
 {
-  "generated_at": "2026-12-10T11:13:28.926848+00:00",
+  "generated_at": "2026-12-11T04:25:06.969306+00:00",
   "articles": [
+    {
+      "id": "f4da504e09de6fd907c6bfd634d128ea",
+      "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+      "link": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+      "summary": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO. The post Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code appeared first on MarkTechPost .",
+      "published_at": "2026-12-11T03:32:19+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "92d5a0576f5461f9b270b8b20375c549",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "summary": "",
+      "published_at": "2026-12-11T00:55:42+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "3ed75776c0dc4f253d6d8938785bcb00",
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [&#8230;]",
+      "published_at": "2026-12-10T21:59:56+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "1a3d6751f365107c2180017a488ed1e5",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [&#8230;]",
+      "published_at": "2026-12-10T21:28:16+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "fb5268d45938b9293cc1f0e7eee0716d",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "summary": "",
+      "published_at": "2026-12-10T21:20:03+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "9ad3a8c275793680bdc34e961e501f0d",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "summary": "",
+      "published_at": "2026-12-10T21:14:59+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "e0cb61ec0e3943322aa38bd5a2749bb5",
+      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+      "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+      "summary": "",
+      "published_at": "2026-12-10T20:55:33+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "5574c606ead95da452819b0af10a7b00",
+      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+      "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+      "summary": "",
+      "published_at": "2026-12-10T20:20:21+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "74000a0a18330e59baaa0b9e87979d47",
+      "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+      "link": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+      "summary": "",
+      "published_at": "2026-12-10T19:35:48+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "5fa45a280f628a1d2801e9bc6a09559c",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new [&#8230;]",
+      "published_at": "2026-12-10T19:29:32+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "0649c789e898274e883cac009871f658",
+      "title": "The Open Data Behind Nemotron Models",
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "summary": "",
+      "published_at": "2026-12-10T19:15:09+00:00",
+      "source": "Hugging Face Blog",
+      "category": "tools",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "3d16d407d41636305691552fa1457fea",
+      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+      "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "summary": "",
+      "published_at": "2026-12-10T19:01:31+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "d2c3c350f73c869e6c6eb064eef3f3fe",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "summary": "",
+      "published_at": "2026-12-10T18:49:39+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "05421aa2e538cd29632a08c5fc314630",
+      "title": "Cryptography for normies",
+      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking [&#8230;]",
+      "published_at": "2026-12-10T17:37:01+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "3c5a453cca64c7d52ae6cee26822b89c",
+      "title": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "summary": "",
+      "published_at": "2026-12-10T17:06:40+00:00",
+      "source": "Google DeepMind",
+      "category": "research",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "b08a59963a280c90fbe154c6e4de9281",
+      "title": "New updates to SynthID Detector",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "source": "Google AI Blog",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "f1e07757abbce8840941101be549cc05",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "source": "Google AI Blog",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "520948494d9dbec5a2f482e897f09ee3",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "source": "Google AI Blog",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "dcc09ed9e89e9557358cf7defca925f8",
+      "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
+      "link": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+      "summary": "",
+      "published_at": "2026-12-10T16:40:59+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "7edcebb5ebbf4f448e63e33d4b4468e6",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "summary": "",
+      "published_at": "2026-12-10T16:39:55+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "6983c5eb18278f03d7f1e9e01d33bb52",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "summary": "A barn in a grass field",
+      "published_at": "2026-12-10T16:00:00+00:00",
+      "source": "Google AI Blog",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "da42b943016a571b5249214e77de99b3",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "summary": "",
+      "published_at": "2026-12-10T16:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "a4de334934e05a49c3f145dbda765ddb",
+      "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
+      "link": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
+      "summary": "Mend.io surveyed 500 security practitioners for its 2026 State of AI in AppSec report. AI is lifting code output, but findings, dependencies and backlogs are growing too, and AppSec rarely owns AI security. The post AI Writes the Code. Who&#8217;s Securing It? Findings from the 2026 State of AI in AppSec Report appeared first on MarkTechPost .",
+      "published_at": "2026-12-10T15:32:23+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "1d3d45525601863bed985b240e72cdf9",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "summary": "",
+      "published_at": "2026-12-10T15:20:13+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "5202fecef7287541b52293d5fc0d31cc",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "summary": "",
+      "published_at": "2026-12-10T15:05:52+00:00",
+      "source": "Hugging Face Blog",
+      "category": "tools",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "886de48118c9a3ce088af6abc88e1053",
+      "title": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "summary": "",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "source": "OpenAI News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "bbac6749f7e2b33b607f1ef0f51a99f3",
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "summary": "Today, I&#8217;m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic&#8217;s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the [&#8230;]",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "9e92ef01b214cd06b4adfa2475551b7a",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "summary": "",
+      "published_at": "2026-12-10T14:58:02+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "f773ca11c3631c3936f9410f6673ec22",
+      "title": "Honoring human rights defenders",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "summary": "",
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "source": "OpenAI News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "8722e4b709a9179d31e231cbc9628034",
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top [&#8230;]",
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "4725efd6c435c134f344b18efe95252d",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "summary": "",
+      "published_at": "2026-12-10T13:59:25+00:00",
+      "source": "Google DeepMind",
+      "category": "research",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "e3201fa04873a6edd13d22dc756f033d",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "summary": "",
+      "published_at": "2026-12-10T13:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "05c98dabc71cbf41689c9f29d51758f5",
+      "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
+      "link": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+      "summary": "",
+      "published_at": "2026-12-10T12:46:43+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "25a4c3ebd1d5e0688d11042525aab128",
+      "title": "Additional privacy information for Australian users",
+      "link": "https://openai.com/policies/au-privacy-information",
+      "summary": "",
+      "published_at": "2026-12-10T12:00:00+00:00",
+      "source": "OpenAI News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "41fe06b970d24e3dfaf2006088592506",
+      "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+      "link": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+      "summary": "",
+      "published_at": "2026-12-10T11:58:48+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "59489a682191cd898f88d9e854822811",
+      "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
+      "link": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
+      "summary": "Meta has contributed Velox, its open-source C++ execution engine, to the Linux Foundation. A planned Velox Foundation, backed by Google, IBM, Microsoft, NVIDIA and Uber, will govern the library behind Presto C++ and Apache Gluten. The post Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance appeared first on MarkTechPost .",
+      "published_at": "2026-12-10T11:12:51+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "ff2f6ed2269a020a99aede700885ad37",
       "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
@@ -32,6 +428,17 @@
       "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "c2ef45da1bc276d41db38a068ee0e351",
+      "title": "Reconstructing molecular structures with AI",
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "summary": "",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "source": "OpenAI News",
+      "category": "company",
+      "importance": "high",
       "body_preview": ""
     },
     {
@@ -398,6 +805,39 @@
       "body_preview": ""
     },
     {
+      "id": "c8850d584fc073f85fdb11be57eb9ecc",
+      "title": "Phonon TTS now speaks 15 languages",
+      "link": "https://huggingface.co/blog/phonon-15-languages",
+      "summary": "",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "category": "tools",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "9a7f746a33aa7d268af0e2e84ca6713b",
+      "title": "Accelerating Color’s beta development with open models",
+      "link": "https://huggingface.co/blog/color-speech",
+      "summary": "",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "category": "tools",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "e0a35db5fcc36fbce169bc5f63ba93de",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "summary": "",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "category": "tools",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
       "id": "be144602ddd480d420ebabbbe673a988",
       "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
       "link": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
@@ -508,17 +948,6 @@
       "body_preview": ""
     },
     {
-      "id": "9f926c21e1bc6bb406424b5b94ac8d9f",
-      "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
-      "link": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
-      "summary": "",
-      "published_at": "2026-12-09T19:14:55+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "1e7d60c6471e1bf62e6a7bec412a0687",
       "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
       "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
@@ -536,17 +965,6 @@
       "summary": "",
       "published_at": "2026-12-09T19:00:00+00:00",
       "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "76bfc47e1e84031bbe14acb7e952dc41",
-      "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
-      "link": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
-      "summary": "",
-      "published_at": "2026-12-09T18:51:07+00:00",
-      "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
       "body_preview": ""
@@ -571,17 +989,6 @@
       "source": "OpenAI News",
       "category": "company",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "1d770ddf31875548860aaa26a35d62aa",
-      "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
-      "link": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
-      "summary": "",
-      "published_at": "2026-12-09T17:59:47+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
       "body_preview": ""
     },
     {
@@ -618,17 +1025,6 @@
       "body_preview": ""
     },
     {
-      "id": "729c3394df88b47efa1ae4f9a590b80d",
-      "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
-      "link": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
-      "summary": "",
-      "published_at": "2026-12-09T17:17:03+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "8d3a55c191bc5b626d417a9bc3d23d62",
       "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
       "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
@@ -651,28 +1047,6 @@
       "body_preview": ""
     },
     {
-      "id": "3fb05140db3a4ef664c0b35b326925a4",
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "summary": "",
-      "published_at": "2026-12-09T17:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "f02063766ace806997926947c8c2ce8e",
-      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-      "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-      "summary": "",
-      "published_at": "2026-12-09T16:30:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "9c86ae048d284a06612e48de1b68411f",
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
@@ -684,17 +1058,6 @@
       "body_preview": ""
     },
     {
-      "id": "6906d6ec8bc4fb299cc5c8bc11279552",
-      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-      "summary": "",
-      "published_at": "2026-12-09T15:25:26+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "0a36132e5b1cd369079f5899b8a128dc",
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
@@ -703,17 +1066,6 @@
       "source": "MIT Technology Review AI",
       "category": "analysis",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "7827780db9194b46211f79f75a670cc6",
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "summary": "",
-      "published_at": "2026-12-09T14:30:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
       "body_preview": ""
     },
     {
@@ -739,17 +1091,6 @@
       "body_preview": ""
     },
     {
-      "id": "6cd47976a2e39dd3545dbcee9a738098",
-      "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
-      "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-      "summary": "",
-      "published_at": "2026-12-09T14:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "024eb30cecd33480b8de2238e46c72f8",
       "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
       "link": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
@@ -761,28 +1102,6 @@
       "body_preview": ""
     },
     {
-      "id": "6e22de8d008e042900b77092361ee1b5",
-      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "summary": "",
-      "published_at": "2026-12-09T12:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "9030af3debd4a7a6620a0d1057d6350a",
-      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across [&#8230;]",
-      "published_at": "2026-12-09T12:00:00+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "da3b44b9c219219c000e7a6b973afaeb",
       "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
       "link": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
@@ -790,17 +1109,6 @@
       "published_at": "2026-12-09T11:34:21+00:00",
       "source": "MarkTechPost",
       "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "2f6c6c7c39fe220790ed7af5843c6917",
-      "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
-      "link": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
-      "summary": "",
-      "published_at": "2026-12-09T09:49:28+00:00",
-      "source": "The Decoder",
-      "category": "industry",
       "importance": "medium",
       "body_preview": ""
     },
@@ -827,105 +1135,6 @@
       "body_preview": ""
     },
     {
-      "id": "bf6df5223d86ca1f973f6c424ca34a3e",
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-      "summary": "",
-      "published_at": "2026-12-08T23:54:44+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "2c774643b039b788094f6b0944553025",
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "summary": "",
-      "published_at": "2026-12-08T23:06:51+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "fd9c7cac1252a8be6f45033f4d1207e6",
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]",
-      "published_at": "2026-12-08T21:31:00+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "ad4d3675e4fc87ba6d28a450854586fb",
-      "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
-      "link": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
-      "summary": "",
-      "published_at": "2026-12-08T21:03:07+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "c1c8153dc83c931d60a451189c8368b1",
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "summary": "",
-      "published_at": "2026-12-08T20:32:13+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "57936da10cf3f1c15428258be48f71e6",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "link": "https://huggingface.co/blog/allenai/specter3",
-      "summary": "",
-      "published_at": "2026-12-08T20:06:21+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "403ac7fa6406a6a1c1b8d859b56fa428",
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, [&#8230;]",
-      "published_at": "2026-12-08T19:40:46+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "e8f71d8112e486991898effdb44039c5",
-      "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
-      "link": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
-      "summary": "",
-      "published_at": "2026-12-08T19:18:26+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "ffc50c6de82647bf8595865b94d26aa1",
-      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [&#8230;]",
-      "published_at": "2026-12-08T18:21:20+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "178960c29cb688e013310ca449590962",
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "link": "https://openai.com/index/vulnerability-response-with-ai",
@@ -934,17 +1143,6 @@
       "source": "OpenAI News",
       "category": "company",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "f3212350ee3e5b466515d2ab50cd2765",
-      "title": "Canva’s new AI agent can design across its entire platform",
-      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you [&#8230;]",
-      "published_at": "2026-12-08T18:00:00+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
       "body_preview": ""
     },
     {
@@ -978,17 +1176,6 @@
       "source": "MIT Technology Review AI",
       "category": "analysis",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "751d39671ac80a441da6d04f0962ca40",
-      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One [&#8230;]",
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
       "body_preview": ""
     },
     {
@@ -1153,39 +1340,6 @@
       "published_at": "2026-12-04T15:30:06+00:00",
       "source": "Hugging Face Blog",
       "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "7062166ee86c9055b6e213b96e5d2bd2",
-      "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
-      "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
-      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context appeared first on MarkTechPost .",
-      "published_at": "2026-12-04T10:50:28+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "6f3cbc0262de3c723a54a95f7deafbc1",
-      "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
-      "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
-      "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops. The post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost .",
-      "published_at": "2026-12-04T08:17:08+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "4dda5a4505cb15f8bc3cc255cbfe5c8c",
-      "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
-      "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
-      "summary": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks. The post Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits appeared first on MarkTechPost .",
-      "published_at": "2026-12-04T05:28:03+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
       "importance": "medium",
       "body_preview": ""
     },
@@ -1496,160 +1650,6 @@
       "category": "tools",
       "importance": "medium",
       "body_preview": ""
-    },
-    {
-      "id": "5878ed5f9c990fdb71b17d0a61e24e83",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "published_at": "2026-11-30T15:00:00+00:00",
-      "source": "Google AI Blog",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "8d42d6e271c5d075efe6ee58b78305b4",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "link": "https://huggingface.co/blog/nvidia/autofa",
-      "summary": "",
-      "published_at": "2026-11-30T13:56:10+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "2dbe94e17f4b8708de509e63e610cb35",
-      "title": "Edge AI in wonderland",
-      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "summary": "",
-      "published_at": "2026-11-30T11:16:32+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "37df5bda9d7be57b7b56c54a75762d01",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "link": "https://openai.com/business/customer-stories/netomi-2026",
-      "summary": "",
-      "published_at": "2026-11-30T08:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "1e1c4c44d93c669db312bd695b332084",
-      "title": "People must remain in control of the future",
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "summary": "",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "525e4370f037816b4ad33feb198091a2",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "summary": "",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "b5319f977cad711689a9d0af2048f7ee",
-      "title": "Evaluating agents entirely on the Hub",
-      "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
-      "summary": "",
-      "published_at": "2026-11-28T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "67758e55ae854b3164f474343cfb2923",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "link": "https://huggingface.co/blog/video-trainium3",
-      "summary": "",
-      "published_at": "2026-11-27T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "0714110fae6923880f3f5ba21cf45680",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "summary": "",
-      "published_at": "2026-11-26T11:37:17+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "971c7d74960cee7e47bdf9b004148b2d",
-      "title": "Announcements",
-      "link": "https://www.anthropic.com/news/announcements",
-      "summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards. Dec 5, 2026 Dec 5, 2026 Joint statement from Anthropic and OpenAI…",
-      "published_at": "",
-      "source": "Anthropic News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards. Dec 5, 2026 Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased mod"
-    },
-    {
-      "id": "7a2d67d6348cd049a5ef68556f9ee532",
-      "title": "Features",
-      "link": "https://www.anthropic.com/news/features",
-      "summary": "The Situation Report A rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible. Sep 21, 2026 Sep 21, 2026 The Situation Report A rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible. The Situation Report A rare Ebola…",
-      "published_at": "",
-      "source": "Anthropic News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": "The Situation Report A rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible. Sep 21, 2026 Sep 21, 2026 The Situation Report A rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible. The Situation Report A rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible. The Situation Report A rare Ebola strain is spreading in the DRC"
-    },
-    {
-      "id": "b4b79af4a8f2dec0dac5c18961ecfa07",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "summary": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle : We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support…",
-      "published_at": "",
-      "source": "Anthropic News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle : We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."
-    },
-    {
-      "id": "45918ec2cb481bbc210391dd7624f6b2",
-      "title": "Security",
-      "link": "https://www.anthropic.com/news/security",
-      "summary": "Joint statement on transition to post-quantum cryptography Dec 2, 2026 Dec 2, 2026 Joint statement on transition to post-quantum cryptography Joint statement on transition to post-quantum cryptography Joint statement on transition to post-quantum cryptography Introducing the Anthropic Cyber Mission We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems…",
-      "published_at": "",
-      "source": "Anthropic News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": "Joint statement on transition to post-quantum cryptography Dec 2, 2026 Dec 2, 2026 Joint statement on transition to post-quantum cryptography Joint statement on transition to post-quantum cryptography Joint statement on transition to post-quantum cryptography Introducing the Anthropic Cyber Mission We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on. Oct 8, 2026 Oct 8, 2026 Introducing the Anthropic Cyber Mission We’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on. Introducin"
-    },
-    {
-      "id": "0518a8882ed9a1d90650d8a5fa1bb636",
-      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’",
-      "link": "https://www.anthropic.com/news/ipo-close",
-      "summary": "option to purchase additional shares, and closing of concurrent private placement",
-      "published_at": "",
-      "source": "Anthropic News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price. The offering consisted of 1,103,351,354 shares sold by Anthropic and 23,648,646 shares sold by certain selling stockholders. The aggregate gross proceeds from the offering, before deducting underwriting discounts and commiss"
     }
   ],
   "milestones": []
