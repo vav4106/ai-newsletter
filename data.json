@@ -1,6 +1,138 @@
 {
-  "generated_at": "2026-12-12T11:00:04.460422+00:00",
+  "generated_at": "2026-12-13T02:34:29.080958+00:00",
   "articles": [
+    {
+      "id": "c74213d253e8eab5579a060ebd937bc1",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary": "",
+      "published_at": "2026-12-12T20:50:56+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "022eb78feb3e17b8bd72ba7f6996306a",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]",
+      "published_at": "2026-12-12T19:13:02+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "a4d8e644d050b4ca3ad17dfc0af6f53d",
+      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "summary": "",
+      "published_at": "2026-12-12T18:41:18+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "dfe73326321226af928ff8732a4c63da",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "",
+      "published_at": "2026-12-12T18:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "272730692af492042705207c56f8b115",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "",
+      "published_at": "2026-12-12T17:27:55+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "dfaa7e70103cde0e95be77910a5f6da9",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]",
+      "published_at": "2026-12-12T17:24:57+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "03d6d8f3143359f88aab088cb41dc25a",
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "link": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "summary": "",
+      "published_at": "2026-12-12T17:18:55+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "227acb270e9197a3afa05a3be3e6961a",
+      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+      "link": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+      "summary": "",
+      "published_at": "2026-12-12T12:41:15+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "cc5f2224d7fa0921d8382138b64d4744",
+      "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+      "link": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+      "summary": "",
+      "published_at": "2026-12-12T12:20:45+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "666f698448fa0d43e1cf562d5004ea24",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet [&#8230;]",
+      "published_at": "2026-12-12T12:00:00+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "a7f8be8b9eb5fd680f2eebf33ecdd464",
+      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "summary": "",
+      "published_at": "2026-12-12T11:58:53+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "de45ba3973290c97e3a3fd17a7a5b5bb",
+      "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+      "link": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+      "summary": "",
+      "published_at": "2026-12-12T11:01:38+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "16e2b6a75845e60be5c1c716388fe577",
       "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
@@ -453,17 +585,6 @@
       "body_preview": ""
     },
     {
-      "id": "836600da19815d2324395d80cff40dd7",
-      "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
-      "link": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
-      "summary": "",
-      "published_at": "2026-12-11T16:19:10+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "59dda43d27de5fe254afa8dfc7745ef2",
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
       "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
@@ -537,17 +658,6 @@
       "published_at": "2026-12-11T13:00:00+00:00",
       "source": "The Verge AI",
       "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "9bb3cb8c2bf7b2bafeea09bb3f0e6c2c",
-      "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
-      "link": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-      "summary": "",
-      "published_at": "2026-12-11T12:29:30+00:00",
-      "source": "The Decoder",
-      "category": "industry",
       "importance": "medium",
       "body_preview": ""
     },
@@ -651,17 +761,6 @@
       "body_preview": ""
     },
     {
-      "id": "1a3d6751f365107c2180017a488ed1e5",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [&#8230;]",
-      "published_at": "2026-12-10T21:28:16+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "fb5268d45938b9293cc1f0e7eee0716d",
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
@@ -684,50 +783,6 @@
       "body_preview": ""
     },
     {
-      "id": "e0cb61ec0e3943322aa38bd5a2749bb5",
-      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
-      "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
-      "summary": "",
-      "published_at": "2026-12-10T20:55:33+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "5574c606ead95da452819b0af10a7b00",
-      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
-      "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
-      "summary": "",
-      "published_at": "2026-12-10T20:20:21+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "74000a0a18330e59baaa0b9e87979d47",
-      "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
-      "link": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
-      "summary": "",
-      "published_at": "2026-12-10T19:35:48+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "5fa45a280f628a1d2801e9bc6a09559c",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new [&#8230;]",
-      "published_at": "2026-12-10T19:29:32+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "0649c789e898274e883cac009871f658",
       "title": "The Open Data Behind Nemotron Models",
       "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
@@ -739,17 +794,6 @@
       "body_preview": ""
     },
     {
-      "id": "3d16d407d41636305691552fa1457fea",
-      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-      "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
-      "summary": "",
-      "published_at": "2026-12-10T19:01:31+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "d2c3c350f73c869e6c6eb064eef3f3fe",
       "title": "Gemini in Chrome can now automatically apply saved AI skills",
       "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
@@ -757,17 +801,6 @@
       "published_at": "2026-12-10T18:49:39+00:00",
       "source": "TechCrunch AI",
       "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "05421aa2e538cd29632a08c5fc314630",
-      "title": "Cryptography for normies",
-      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking [&#8230;]",
-      "published_at": "2026-12-10T17:37:01+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
       "importance": "medium",
       "body_preview": ""
     },
@@ -1066,39 +1099,6 @@
       "source": "Google AI Blog",
       "category": "company",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "f30efb41b8daef332aca8778ea6d1a4f",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "summary": "",
-      "published_at": "2026-12-09T22:26:39+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "b82d38f0139ff3b962ef1f51828c79ef",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "summary": "",
-      "published_at": "2026-12-09T22:19:32+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "57560f82cd0db15c76a8b17e6b7841cd",
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "summary": "",
-      "published_at": "2026-12-09T21:48:56+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
       "body_preview": ""
     },
     {
