@@ -1,6 +1,83 @@
 {
-  "generated_at": "2026-12-16T19:43:19.522994+00:00",
+  "generated_at": "2026-12-17T01:06:41.905184+00:00",
   "articles": [
+    {
+      "id": "accb7866fb57910683d43efecf4b5b4d",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "summary": "",
+      "published_at": "2026-12-17T00:21:58+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "bf66ebe10885138777f1065cf952ba0e",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "summary": "",
+      "published_at": "2026-12-16T22:01:11+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "92ea5d91b2dfdee99d3a9c5bd15bda34",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "summary": "",
+      "published_at": "2026-12-16T20:48:54+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "a3207ee75ee40214280d8be715d9717e",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "summary": "",
+      "published_at": "2026-12-16T20:40:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "12787d95f437a2385612b651e97af565",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "summary": "",
+      "published_at": "2026-12-16T20:38:07+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "da131d25a845a1fa88b11e0640b9dba9",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "source": "Google DeepMind",
+      "category": "research",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "c2138e693d01271d57cf38c32f5e23b8",
+      "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+      "link": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
+      "summary": "",
+      "published_at": "2026-12-16T20:00:42+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "bafb5ca0e16670925243f4c894027173",
       "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
@@ -816,17 +893,6 @@
       "body_preview": ""
     },
     {
-      "id": "f0b9c908c63f85f3cca7fa80f21efc06",
-      "title": "Google opens background Computer Use to free Gemini Mac users",
-      "link": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
-      "summary": "",
-      "published_at": "2026-12-15T19:20:13+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "9dc59254a72a66248648286d70de8d4e",
       "title": "AI is getting smarter — and better at hiding what it’s up to",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
@@ -981,17 +1047,6 @@
       "body_preview": ""
     },
     {
-      "id": "7c2083af06e1eede534b962d5cb9c250",
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "summary": "",
-      "published_at": "2026-12-15T12:41:58+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "fc24d8623a1a2dca4fc4f9e562fa846c",
       "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
       "link": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
@@ -999,28 +1054,6 @@
       "published_at": "2026-12-15T12:30:29+00:00",
       "source": "MarkTechPost",
       "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "b3555962cb9ed0ecf06589bc768684f9",
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "summary": "",
-      "published_at": "2026-12-15T12:24:20+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "de03d8b7fe740f50695d95190bd024b0",
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "summary": "",
-      "published_at": "2026-12-15T12:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
       "importance": "medium",
       "body_preview": ""
     },
@@ -1080,17 +1113,6 @@
       "body_preview": ""
     },
     {
-      "id": "697598ee9df15bf873e6b45244262634",
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "summary": "",
-      "published_at": "2026-12-15T00:46:47+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "b2d441ed995303a8727016da054e1a6b",
       "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
       "link": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
@@ -1120,17 +1142,6 @@
       "published_at": "2026-12-15T00:00:00+00:00",
       "source": "Hugging Face Blog",
       "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "1752d7564458a424f56a0b385d5eb6aa",
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "summary": "",
-      "published_at": "2026-12-14T20:41:52+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
       "importance": "medium",
       "body_preview": ""
     },
@@ -1637,17 +1648,6 @@
       "published_at": "2026-12-08T17:00:00+00:00",
       "source": "Google AI Blog",
       "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "1c3fe0bef918cda9d1b47ed05af3bfbc",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models&#8230;",
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "source": "MIT Technology Review AI",
-      "category": "analysis",
       "importance": "high",
       "body_preview": ""
     }
