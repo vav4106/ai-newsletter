@@ -1,6 +1,105 @@
 {
-  "generated_at": "2026-12-17T07:07:48.806246+00:00",
+  "generated_at": "2026-12-17T14:13:56.476593+00:00",
   "articles": [
+    {
+      "id": "649b7ffca6749f78d60f11e6226245f1",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [&#8230;]",
+      "published_at": "2026-12-17T13:30:00+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "21e41733fb9e85fc0359c73a1ebef246",
+      "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+      "link": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+      "summary": "",
+      "published_at": "2026-12-17T12:47:00+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "9d3c485bac7bd5d0be64443abc5ab93c",
+      "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+      "link": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+      "summary": "",
+      "published_at": "2026-12-17T12:03:01+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "b2e33ec5caf239ef813148f3a8c238e8",
+      "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
+      "link": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
+      "summary": "",
+      "published_at": "2026-12-17T11:56:38+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "905d5e89ffc3ee92a00f830c712b100b",
+      "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+      "link": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
+      "summary": "",
+      "published_at": "2026-12-17T10:49:51+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "51aa5beff270b6e9fab30b03db3f370c",
+      "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+      "link": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+      "summary": "",
+      "published_at": "2026-12-17T10:27:01+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "59ff9031a7d174dcca47e8a88cd1ff63",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+      "published_at": "2026-12-17T09:40:09+00:00",
+      "source": "MIT Technology Review AI",
+      "category": "analysis",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "c05252398eec51e2a69aafa5b322b7fe",
+      "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+      "link": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+      "summary": "",
+      "published_at": "2026-12-17T09:33:28+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "706179c2281d8411bc4a69b86261acb6",
+      "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
+      "link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+      "summary": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on MarkTechPost .",
+      "published_at": "2026-12-17T09:25:17+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "3db26b3d8ebf37cf4d0532d686d30a61",
       "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
@@ -398,6 +497,17 @@
       "body_preview": ""
     },
     {
+      "id": "29f85456177df855009e89ab4b9a2dd4",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "summary": "",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "source": "OpenAI News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
       "id": "bf66ebe10885138777f1065cf952ba0e",
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
       "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
@@ -629,28 +739,6 @@
       "body_preview": ""
     },
     {
-      "id": "3451fd3048d3eab4808b0c9d13cf1ff2",
-      "title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
-      "link": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
-      "summary": "",
-      "published_at": "2026-12-16T15:03:16+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "bfbcaf13c7c485590a8fe635b91a03ad",
-      "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
-      "link": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
-      "summary": "",
-      "published_at": "2026-12-16T14:03:42+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "7f4bf10c048d15f8be66834c784a6fbd",
       "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
       "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
@@ -739,17 +827,6 @@
       "body_preview": ""
     },
     {
-      "id": "4e64b88b7f3c786e00bb5b000cf49abc",
-      "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
-      "link": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
-      "summary": "",
-      "published_at": "2026-12-16T11:42:54+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "2af9fcbd5e53562fe862076093ba914f",
       "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
       "link": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
@@ -757,17 +834,6 @@
       "published_at": "2026-12-16T11:04:07+00:00",
       "source": "MarkTechPost",
       "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "83eb52c3c74239a2a6bfca4e8c9f9875",
-      "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
-      "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
-      "summary": "",
-      "published_at": "2026-12-16T09:08:30+00:00",
-      "source": "The Decoder",
-      "category": "industry",
       "importance": "medium",
       "body_preview": ""
     },
@@ -915,17 +981,6 @@
       "body_preview": ""
     },
     {
-      "id": "0ff21025a125d39a6353dd142b3450bb",
-      "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
-      "link": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
-      "summary": "",
-      "published_at": "2026-12-15T19:56:35+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "008e49c213dec630f4cfd4af990cd197",
       "title": "AI agents are running into a busywork problem",
       "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
@@ -933,28 +988,6 @@
       "published_at": "2026-12-15T19:48:51+00:00",
       "source": "TechCrunch AI",
       "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "bebb04e293bec6853e097c83650068c5",
-      "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
-      "link": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
-      "summary": "",
-      "published_at": "2026-12-15T19:27:47+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "9dc59254a72a66248648286d70de8d4e",
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [&#8230;]",
-      "published_at": "2026-12-15T19:00:00+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
       "importance": "medium",
       "body_preview": ""
     },
@@ -981,9 +1014,9 @@
       "body_preview": ""
     },
     {
-      "id": "3b13c6a3e395a7e676555154db8260bb",
-      "title": "Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "id": "d36b2d89264a2143d26f7ae759df3e62",
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
       "summary": "",
       "published_at": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI News",
@@ -992,9 +1025,9 @@
       "body_preview": ""
     },
     {
-      "id": "d36b2d89264a2143d26f7ae759df3e62",
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
+      "id": "3b13c6a3e395a7e676555154db8260bb",
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
       "summary": "",
       "published_at": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI News",
@@ -1146,17 +1179,6 @@
       "body_preview": ""
     },
     {
-      "id": "b2d441ed995303a8727016da054e1a6b",
-      "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
-      "link": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
-      "summary": "Kimi K3.1 Pro and DeepSeek V4.1 Flash now run on 30+ inference hosts. We compare price, throughput, latency and agent-task error rates, plus hardware needs and licenses, to find the best provider for each workload. The post Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026) appeared first on MarkTechPost .",
-      "published_at": "2026-12-15T00:10:03+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "329c892bc4e1c889f520a1e8ee4c0bb7",
       "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
       "link": "https://huggingface.co/blog/diffusersjs",
@@ -1245,9 +1267,9 @@
       "body_preview": ""
     },
     {
-      "id": "8a092d331e32d4c190025799c3c94ff5",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "id": "247448001e5ddb6f78a013afd0165ff3",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "summary": "",
       "published_at": "2026-12-14T00:00:00+00:00",
       "source": "OpenAI News",
@@ -1267,9 +1289,9 @@
       "body_preview": ""
     },
     {
-      "id": "247448001e5ddb6f78a013afd0165ff3",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "id": "8a092d331e32d4c190025799c3c94ff5",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "summary": "",
       "published_at": "2026-12-14T00:00:00+00:00",
       "source": "OpenAI News",
@@ -1625,28 +1647,6 @@
       "summary": "",
       "published_at": "2026-12-08T18:00:00+00:00",
       "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "83ec1885499f73b4c1523082cd73c5eb",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "source": "Google AI Blog",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "8129d5fbf9cfb96e99e60f3ab38a70ce",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "source": "Google AI Blog",
       "category": "company",
       "importance": "high",
       "body_preview": ""
