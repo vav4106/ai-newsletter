@@ -1,6 +1,39 @@
 {
-  "generated_at": "2026-12-18T18:30:48.430362+00:00",
+  "generated_at": "2026-12-18T22:18:04.945935+00:00",
   "articles": [
+    {
+      "id": "c3f060eba2d1302f7f5a2fd37467e3f4",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "summary": "",
+      "published_at": "2026-12-18T20:48:26+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "9061bae28cfc894b50054380a822acc5",
+      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+      "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+      "summary": "",
+      "published_at": "2026-12-18T19:14:55+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "ec434c2121a37dfcef1545f0a4529933",
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "summary": "",
+      "published_at": "2026-12-18T18:34:29+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "20ad985be5e8b20bbeb15195c171cd66",
       "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
@@ -10,6 +43,17 @@
       "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "c852d1a5ab77c85c612fde765aae612f",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "source": "Google AI Blog",
+      "category": "company",
+      "importance": "high",
       "body_preview": ""
     },
     {
@@ -87,6 +131,17 @@
       "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "4a432518e9c367d7413acaf753040f24",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "summary": "",
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "source": "OpenAI News",
+      "category": "company",
+      "importance": "high",
       "body_preview": ""
     },
     {
@@ -618,17 +673,6 @@
       "body_preview": ""
     },
     {
-      "id": "ab07e77387f44b9b716715d03c2dd49e",
-      "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
-      "link": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
-      "summary": "",
-      "published_at": "2026-12-17T20:02:05+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "941299ff2003e995d6aaaec5d4deaac4",
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
@@ -640,23 +684,12 @@
       "body_preview": ""
     },
     {
-      "id": "9be0e0519350adb1ff6e653544d53918",
-      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "id": "26a5dbfd744b3430625e73fbfc9a31af",
+      "title": "Small pipes could be a big business — if Autofac can automate it",
       "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "summary": "",
       "published_at": "2026-12-17T19:30:32+00:00",
       "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "721e9dcaa93f7fe7946aead0c3f2cb33",
-      "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
-      "link": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
-      "summary": "",
-      "published_at": "2026-12-17T19:25:53+00:00",
-      "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
       "body_preview": ""
@@ -684,8 +717,8 @@
       "body_preview": ""
     },
     {
-      "id": "e705fcd62bc80f102addacbc466eb999",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "id": "f79d6437ee4eb8fb7c71e2e49440ebf7",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "summary": "",
       "published_at": "2026-12-17T18:29:37+00:00",
@@ -992,17 +1025,6 @@
       "body_preview": ""
     },
     {
-      "id": "bf66ebe10885138777f1065cf952ba0e",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "summary": "",
-      "published_at": "2026-12-16T22:01:11+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "da131d25a845a1fa88b11e0640b9dba9",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -1168,9 +1190,9 @@
       "body_preview": ""
     },
     {
-      "id": "d36b2d89264a2143d26f7ae759df3e62",
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
+      "id": "3b13c6a3e395a7e676555154db8260bb",
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
       "summary": "",
       "published_at": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI News",
@@ -1179,9 +1201,9 @@
       "body_preview": ""
     },
     {
-      "id": "3b13c6a3e395a7e676555154db8260bb",
-      "title": "Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "id": "d36b2d89264a2143d26f7ae759df3e62",
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
       "summary": "",
       "published_at": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI News",
@@ -1399,9 +1421,9 @@
       "body_preview": ""
     },
     {
-      "id": "8a092d331e32d4c190025799c3c94ff5",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "id": "b319153372105718fbb861109b50d18d",
+      "title": "How teams across MIXI build software with Codex",
+      "link": "https://openai.com/business/customer-stories/mixi-codex",
       "summary": "",
       "published_at": "2026-12-14T00:00:00+00:00",
       "source": "OpenAI News",
@@ -1421,9 +1443,9 @@
       "body_preview": ""
     },
     {
-      "id": "b319153372105718fbb861109b50d18d",
-      "title": "How teams across MIXI build software with Codex",
-      "link": "https://openai.com/business/customer-stories/mixi-codex",
+      "id": "8a092d331e32d4c190025799c3c94ff5",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "summary": "",
       "published_at": "2026-12-14T00:00:00+00:00",
       "source": "OpenAI News",
@@ -1622,28 +1644,6 @@
       "id": "c8850d584fc073f85fdb11be57eb9ecc",
       "title": "Phonon TTS now speaks 15 languages",
       "link": "https://huggingface.co/blog/phonon-15-languages",
-      "summary": "",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "9a7f746a33aa7d268af0e2e84ca6713b",
-      "title": "Accelerating Color’s beta development with open models",
-      "link": "https://huggingface.co/blog/color-speech",
-      "summary": "",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "e0a35db5fcc36fbce169bc5f63ba93de",
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
       "summary": "",
       "published_at": "2026-12-10T00:00:00+00:00",
       "source": "Hugging Face Blog",
