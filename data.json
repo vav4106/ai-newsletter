@@ -1,6 +1,39 @@
 {
-  "generated_at": "2026-12-17T22:45:30.848055+00:00",
+  "generated_at": "2026-12-18T01:48:14.102106+00:00",
   "articles": [
+    {
+      "id": "c745e6d9a45b6ad31bb7111f44de5fc2",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "",
+      "published_at": "2026-12-18T01:32:25+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "c4ad6f9f41a28dbe05a9aca2c3f320df",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "",
+      "published_at": "2026-12-18T01:02:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "f81c58c5cc8d13c1844bd92cfb044219",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "summary": "",
+      "published_at": "2026-12-17T22:51:03+00:00",
+      "source": "Hugging Face Blog",
+      "category": "tools",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "e0e1ebb9c43fcb89d93002970ad75a1b",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -46,6 +79,17 @@
       "body_preview": ""
     },
     {
+      "id": "ab07e77387f44b9b716715d03c2dd49e",
+      "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+      "link": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+      "summary": "",
+      "published_at": "2026-12-17T20:02:05+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
       "id": "941299ff2003e995d6aaaec5d4deaac4",
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
@@ -63,6 +107,17 @@
       "summary": "",
       "published_at": "2026-12-17T19:30:32+00:00",
       "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "721e9dcaa93f7fe7946aead0c3f2cb33",
+      "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+      "link": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+      "summary": "",
+      "published_at": "2026-12-17T19:25:53+00:00",
+      "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
       "body_preview": ""
@@ -86,6 +141,17 @@
       "published_at": "2026-12-17T18:53:08+00:00",
       "source": "The Verge AI",
       "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "10ec0d494d34720ddd5c30c4adf2c8bc",
+      "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+      "link": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+      "summary": "",
+      "published_at": "2026-12-17T18:39:41+00:00",
+      "source": "The Decoder",
+      "category": "industry",
       "importance": "medium",
       "body_preview": ""
     },
@@ -167,6 +233,28 @@
       "body_preview": ""
     },
     {
+      "id": "fb97422376be2538a86180bb8afa8f53",
+      "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+      "link": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+      "summary": "",
+      "published_at": "2026-12-17T17:41:20+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "b2645f76e3526c43f407b31b451f3e81",
+      "title": "Google Finance lands on iPhone with AI answers about your portfolio",
+      "link": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
+      "summary": "",
+      "published_at": "2026-12-17T17:00:48+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
       "id": "54322f41b3bc169aecdb80108a6f5062",
       "title": "Global post-election report",
       "link": "https://openai.com/index/global-post-election-report",
@@ -211,12 +299,45 @@
       "body_preview": ""
     },
     {
+      "id": "f320e5b914ecdeafb4abec44ecdf982e",
+      "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+      "link": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
+      "summary": "",
+      "published_at": "2026-12-17T16:53:32+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
       "id": "99abab6ac652c9c65a53e2728d5e7fab",
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
       "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
       "summary": "",
       "published_at": "2026-12-17T15:21:16+00:00",
       "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "675b86994f33f6768cd93b302b9885d5",
+      "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+      "link": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+      "summary": "",
+      "published_at": "2026-12-17T15:19:58+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "97f1fab82a114939c8e737fd08323f09",
+      "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+      "link": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+      "summary": "",
+      "published_at": "2026-12-17T15:06:45+00:00",
+      "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
       "body_preview": ""
@@ -273,6 +394,28 @@
       "published_at": "2026-12-17T13:30:00+00:00",
       "source": "The Verge AI",
       "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "21e41733fb9e85fc0359c73a1ebef246",
+      "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+      "link": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+      "summary": "",
+      "published_at": "2026-12-17T12:47:00+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "9d3c485bac7bd5d0be64443abc5ab93c",
+      "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+      "link": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+      "summary": "",
+      "published_at": "2026-12-17T12:03:01+00:00",
+      "source": "The Decoder",
+      "category": "industry",
       "importance": "medium",
       "body_preview": ""
     },
@@ -750,28 +893,6 @@
       "body_preview": ""
     },
     {
-      "id": "a3207ee75ee40214280d8be715d9717e",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "summary": "",
-      "published_at": "2026-12-16T20:40:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "12787d95f437a2385612b651e97af565",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "summary": "",
-      "published_at": "2026-12-16T20:38:07+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "da131d25a845a1fa88b11e0640b9dba9",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -992,20 +1113,9 @@
       "body_preview": ""
     },
     {
-      "id": "ff20a50d83fad6e653268713298d6ef5",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "summary": "",
-      "published_at": "2026-12-15T18:00:53+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "d36b2d89264a2143d26f7ae759df3e62",
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
+      "id": "3b13c6a3e395a7e676555154db8260bb",
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
       "summary": "",
       "published_at": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI News",
@@ -1014,9 +1124,9 @@
       "body_preview": ""
     },
     {
-      "id": "3b13c6a3e395a7e676555154db8260bb",
-      "title": "Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "id": "d36b2d89264a2143d26f7ae759df3e62",
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
       "summary": "",
       "published_at": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI News",
@@ -1538,116 +1648,6 @@
       "published_at": "2026-12-09T18:00:00+00:00",
       "source": "OpenAI News",
       "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "ec5d5577783e42871855f0f06c1190f5",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "published_at": "2026-12-09T17:00:00+00:00",
-      "source": "Google AI Blog",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "9c86ae048d284a06612e48de1b68411f",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "summary": "",
-      "published_at": "2026-12-09T16:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "0a36132e5b1cd369079f5899b8a128dc",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;",
-      "published_at": "2026-12-09T14:54:05+00:00",
-      "source": "MIT Technology Review AI",
-      "category": "analysis",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "b3859a0d0dd3fd68af32b92739f8034f",
-      "title": "Fraud prevention as a catalyst for growth",
-      "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring&#8230;",
-      "published_at": "2026-12-09T14:22:13+00:00",
-      "source": "MIT Technology Review AI",
-      "category": "analysis",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "9f62f04d7d0d35154b5e5d739a53a034",
-      "title": "How much water and electricity does AI use?",
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "summary": "",
-      "published_at": "2026-12-09T09:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "a8e880f2aa6c151b1c8b76ec1731f810",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "link": "https://huggingface.co/blog/recall-eval",
-      "summary": "",
-      "published_at": "2026-12-09T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "178960c29cb688e013310ca449590962",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "summary": "",
-      "published_at": "2026-12-08T18:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "83ec1885499f73b4c1523082cd73c5eb",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "source": "Google AI Blog",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "8129d5fbf9cfb96e99e60f3ab38a70ce",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "source": "Google AI Blog",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "74ae5e2c0f2449a6e8e0f78a266020f5",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "summary": "",
-      "published_at": "2026-12-08T14:20:38+00:00",
-      "source": "Google DeepMind",
-      "category": "research",
       "importance": "high",
       "body_preview": ""
     }
