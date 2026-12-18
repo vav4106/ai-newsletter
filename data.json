@@ -1,6 +1,50 @@
 {
-  "generated_at": "2026-12-18T13:56:36.451727+00:00",
+  "generated_at": "2026-12-18T18:30:48.430362+00:00",
   "articles": [
+    {
+      "id": "20ad985be5e8b20bbeb15195c171cd66",
+      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+      "link": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+      "summary": "",
+      "published_at": "2026-12-18T17:43:37+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "829e0e60ad2e8f1ecc6804605c0622ef",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "summary": "",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "f91417830051ea9885f624b6f9208b26",
+      "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+      "link": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+      "summary": "",
+      "published_at": "2026-12-18T15:10:36+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "536a456b889c825a81d5c7545302bcc5",
+      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+      "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+      "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model appeared first on MarkTechPost .",
+      "published_at": "2026-12-18T14:43:28+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "030cf5280bc788726e88c3f73d481294",
       "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
@@ -9,6 +53,17 @@
       "published_at": "2026-12-18T13:22:46+00:00",
       "source": "The Decoder",
       "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "c0c55f536d51573ea8dd75c4a8a3bb2f",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [&#8230;]",
+      "published_at": "2026-12-18T13:00:03+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
       "importance": "medium",
       "body_preview": ""
     },
@@ -87,6 +142,28 @@
       "source": "MarkTechPost",
       "category": "research",
       "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "f364dfd304f9313a5a6b9d62758a2c75",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "source": "OpenAI News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "5d0df5af1ddb53ca9c6b693eba034492",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "summary": "",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "source": "OpenAI News",
+      "category": "company",
+      "importance": "high",
       "body_preview": ""
     },
     {
@@ -475,6 +552,17 @@
       "body_preview": ""
     },
     {
+      "id": "fdd43e8ddd7f0365041ebe3377ea9470",
+      "title": "Market beyond your means",
+      "link": "https://openai.com/index/market-beyond-your-means",
+      "summary": "",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "source": "OpenAI News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
       "id": "cc152cde4eb9778fb11a1e1543408a2e",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "link": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -596,17 +684,6 @@
       "body_preview": ""
     },
     {
-      "id": "10ec0d494d34720ddd5c30c4adf2c8bc",
-      "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
-      "link": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
-      "summary": "",
-      "published_at": "2026-12-17T18:39:41+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "e705fcd62bc80f102addacbc466eb999",
       "title": "Mistral takes aim at China’s open AI dominance with two new models",
       "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
@@ -679,17 +756,6 @@
       "summary": "",
       "published_at": "2026-12-17T17:42:57+00:00",
       "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "fb97422376be2538a86180bb8afa8f53",
-      "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
-      "link": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-      "summary": "",
-      "published_at": "2026-12-17T17:41:20+00:00",
-      "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
       "body_preview": ""
@@ -937,17 +1003,6 @@
       "body_preview": ""
     },
     {
-      "id": "92ea5d91b2dfdee99d3a9c5bd15bda34",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "summary": "",
-      "published_at": "2026-12-16T20:48:54+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "da131d25a845a1fa88b11e0640b9dba9",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -1014,17 +1069,6 @@
       "body_preview": ""
     },
     {
-      "id": "cbdeaef94a331b893494a51455efe6f7",
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency [&#8230;]",
-      "published_at": "2026-12-16T15:45:27+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "4ec0bd58085fb2e7472e20a39704d7b5",
       "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
       "link": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
@@ -1076,17 +1120,6 @@
       "published_at": "2026-12-16T12:20:44+00:00",
       "source": "Hugging Face Blog",
       "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "2af9fcbd5e53562fe862076093ba914f",
-      "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
-      "link": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
-      "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on MarkTechPost .",
-      "published_at": "2026-12-16T11:04:07+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
       "importance": "medium",
       "body_preview": ""
     },
@@ -1366,9 +1399,9 @@
       "body_preview": ""
     },
     {
-      "id": "b319153372105718fbb861109b50d18d",
-      "title": "How teams across MIXI build software with Codex",
-      "link": "https://openai.com/business/customer-stories/mixi-codex",
+      "id": "8a092d331e32d4c190025799c3c94ff5",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "summary": "",
       "published_at": "2026-12-14T00:00:00+00:00",
       "source": "OpenAI News",
@@ -1388,9 +1421,9 @@
       "body_preview": ""
     },
     {
-      "id": "8a092d331e32d4c190025799c3c94ff5",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "id": "b319153372105718fbb861109b50d18d",
+      "title": "How teams across MIXI build software with Codex",
+      "link": "https://openai.com/business/customer-stories/mixi-codex",
       "summary": "",
       "published_at": "2026-12-14T00:00:00+00:00",
       "source": "OpenAI News",
@@ -1613,39 +1646,6 @@
       "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
       "summary": "",
       "published_at": "2026-12-10T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "32963ac1a2fe895cdb5b1c607dd51dae",
-      "title": "Updating the alignment and",
-      "link": "https://www.anthropic.com/news/risk-report-updates",
-      "summary": "AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "source": "Anthropic News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": "In August 2026, we published our most recent Risk Report , a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it. Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D). 1 Alignment. Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August. In August, we thought the evidence suggested “very low” risk, although we rated it “low” as a "
-    },
-    {
-      "id": "a9c3f00381c8ad177c37ca518d885b42",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "published_at": "2026-12-09T22:30:00+00:00",
-      "source": "Google AI Blog",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "1e7d60c6471e1bf62e6a7bec412a0687",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "summary": "",
-      "published_at": "2026-12-09T19:14:53+00:00",
       "source": "Hugging Face Blog",
       "category": "tools",
       "importance": "medium",
