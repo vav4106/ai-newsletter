@@ -1,6 +1,50 @@
 {
-  "generated_at": "2026-12-19T17:18:41.652973+00:00",
+  "generated_at": "2026-12-19T20:18:32.417293+00:00",
   "articles": [
+    {
+      "id": "535b9748012efe412a44216bd3c24051",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "summary": "",
+      "published_at": "2026-12-19T20:05:57+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "3f76540f44c5b02e29713dfa66fdc529",
+      "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+      "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+      "summary": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost .",
+      "published_at": "2026-12-19T19:11:05+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "7fb313cc39e12f91027db2c928f1075c",
+      "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+      "link": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+      "summary": "",
+      "published_at": "2026-12-19T18:46:58+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "aea66dcac98264bd04b0dbf2faedd3bd",
+      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+      "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+      "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost .",
+      "published_at": "2026-12-19T18:34:00+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "4bc17a8ffd02ae5180965fea2006dca4",
       "title": "The year AI got better, and the backlash got worse",
@@ -206,17 +250,6 @@
       "summary": "",
       "published_at": "2026-12-18T20:48:26+00:00",
       "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "9061bae28cfc894b50054380a822acc5",
-      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
-      "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
-      "summary": "",
-      "published_at": "2026-12-18T19:14:55+00:00",
-      "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
       "body_preview": ""
@@ -700,39 +733,6 @@
       "link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
       "summary": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on MarkTechPost .",
       "published_at": "2026-12-17T09:25:17+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "3db26b3d8ebf37cf4d0532d686d30a61",
-      "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
-      "link": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
-      "summary": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection appeared first on MarkTechPost .",
-      "published_at": "2026-12-17T05:25:14+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "5d8a92786bc000e57358b6501826111e",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "summary": "",
-      "published_at": "2026-12-17T04:53:24+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "1e343761eabc740d8cae8d7d818ebe65",
-      "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
-      "link": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
-      "summary": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights. The post Best AI Decision Models in 2026: 10 Models Ranked and Compared appeared first on MarkTechPost .",
-      "published_at": "2026-12-17T02:26:09+00:00",
       "source": "MarkTechPost",
       "category": "research",
       "importance": "medium",
