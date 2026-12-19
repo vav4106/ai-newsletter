@@ -1,6 +1,72 @@
 {
-  "generated_at": "2026-12-19T12:42:56.935424+00:00",
+  "generated_at": "2026-12-19T17:18:41.652973+00:00",
   "articles": [
+    {
+      "id": "4bc17a8ffd02ae5180965fea2006dca4",
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
+      "published_at": "2026-12-19T15:00:00+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "e27a66bf638e14f7c36a520604260c4f",
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "summary": "",
+      "published_at": "2026-12-19T14:30:32+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "90b6bcfdf98cc96cd2b04f8fbb58c86f",
+      "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+      "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+      "summary": "",
+      "published_at": "2026-12-19T14:17:14+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "3c6ac6d1fe0cc549be1a8ffcc75121a3",
+      "title": "Of course AI can’t make GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [&#8230;]",
+      "published_at": "2026-12-19T14:00:00+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "8175b501d718ae3a12c91bcd19ad3350",
+      "title": "Our favorite Installer things of 2026",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary [&#8230;]",
+      "published_at": "2026-12-19T13:00:00+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "4261bf3d07b911744c47de66c7d00deb",
+      "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+      "link": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+      "summary": "",
+      "published_at": "2026-12-19T12:48:12+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "c5a9a302ffc4cf45d748ac887189587f",
       "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
@@ -156,28 +222,6 @@
       "body_preview": ""
     },
     {
-      "id": "ec434c2121a37dfcef1545f0a4529933",
-      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-      "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-      "summary": "",
-      "published_at": "2026-12-18T18:34:29+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "20ad985be5e8b20bbeb15195c171cd66",
-      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
-      "link": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
-      "summary": "",
-      "published_at": "2026-12-18T17:43:37+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "c852d1a5ab77c85c612fde765aae612f",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -195,17 +239,6 @@
       "summary": "",
       "published_at": "2026-12-18T16:00:00+00:00",
       "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "f91417830051ea9885f624b6f9208b26",
-      "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
-      "link": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
-      "summary": "",
-      "published_at": "2026-12-18T15:10:36+00:00",
-      "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
       "body_preview": ""
@@ -618,17 +651,6 @@
       "body_preview": ""
     },
     {
-      "id": "467a5b435e67ea9b410d5c295c71be1c",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all [&#8230;]",
-      "published_at": "2026-12-17T15:00:00+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "40f0f5bb404ce5e6ebf06ee0e7e2c759",
       "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
       "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
@@ -659,17 +681,6 @@
       "source": "Google AI Blog",
       "category": "company",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "649b7ffca6749f78d60f11e6226245f1",
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [&#8230;]",
-      "published_at": "2026-12-17T13:30:00+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
       "body_preview": ""
     },
     {
@@ -769,17 +780,6 @@
       "source": "Google DeepMind",
       "category": "research",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "40e93379ee22ee4b3860ca56101e7df2",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [&#8230;]",
-      "published_at": "2026-12-16T18:30:00+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
       "body_preview": ""
     },
     {
