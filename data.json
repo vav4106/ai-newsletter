@@ -1,6 +1,105 @@
 {
-  "generated_at": "2026-12-20T13:13:32.978482+00:00",
+  "generated_at": "2026-12-20T17:47:22.249995+00:00",
   "articles": [
+    {
+      "id": "b628465eec028b6126395c5704b5e22e",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "summary": "",
+      "published_at": "2026-12-20T17:26:34+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "910238d107a2af292ae7bc90673a87a9",
+      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+      "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+      "summary": "",
+      "published_at": "2026-12-20T16:38:16+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "d5e28a4eba7e7505e85af367fa758054",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "summary": "",
+      "published_at": "2026-12-20T16:10:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "0a37ba87d66618799b9a592e9069360e",
+      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "link": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+      "summary": "",
+      "published_at": "2026-12-20T16:03:37+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "252414b4ed4177f5513510695b2d09ae",
+      "title": "Tech companies are using terms of service to block independent AI tests",
+      "link": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+      "summary": "",
+      "published_at": "2026-12-20T15:54:23+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "f5dcea634f46bedfe73b8a001a28b22a",
+      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+      "link": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+      "summary": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable execution engines. Mastra (1.91.0, Apache 2.0 core) is the [&#8230;] The post Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra appeared first on MarkTechPost .",
+      "published_at": "2026-12-20T15:20:41+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "02ea2e41fe9fcd8f6e1c87088873869b",
+      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+      "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+      "summary": "",
+      "published_at": "2026-12-20T13:58:05+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "005a3597e9aaf45c02b1b1fb0ad576a0",
+      "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+      "link": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+      "summary": "",
+      "published_at": "2026-12-20T13:38:00+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "4f54c9c7c10badeca9c842f72dd85654",
+      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "link": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+      "summary": "",
+      "published_at": "2026-12-20T13:15:42+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "4bdde8802e97caee1d121ab54604a6df",
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -101,17 +200,6 @@
       "body_preview": ""
     },
     {
-      "id": "7fb313cc39e12f91027db2c928f1075c",
-      "title": "OpenAI's AI agents took on more research decisions while humans lost track",
-      "link": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
-      "summary": "",
-      "published_at": "2026-12-19T18:46:58+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "aea66dcac98264bd04b0dbf2faedd3bd",
       "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
       "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
@@ -134,28 +222,6 @@
       "body_preview": ""
     },
     {
-      "id": "e27a66bf638e14f7c36a520604260c4f",
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-      "summary": "",
-      "published_at": "2026-12-19T14:30:32+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "90b6bcfdf98cc96cd2b04f8fbb58c86f",
-      "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
-      "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
-      "summary": "",
-      "published_at": "2026-12-19T14:17:14+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "3c6ac6d1fe0cc549be1a8ffcc75121a3",
       "title": "Of course AI can’t make GTA VI",
       "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
@@ -174,39 +240,6 @@
       "published_at": "2026-12-19T13:00:00+00:00",
       "source": "The Verge AI",
       "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "4261bf3d07b911744c47de66c7d00deb",
-      "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
-      "link": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
-      "summary": "",
-      "published_at": "2026-12-19T12:48:12+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "c5a9a302ffc4cf45d748ac887189587f",
-      "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
-      "link": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
-      "summary": "",
-      "published_at": "2026-12-19T12:41:16+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "b547d858fef03a73bf1cc60a8a1c8db2",
-      "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
-      "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
-      "summary": "",
-      "published_at": "2026-12-19T12:31:48+00:00",
-      "source": "The Decoder",
-      "category": "industry",
       "importance": "medium",
       "body_preview": ""
     },
@@ -681,39 +714,6 @@
       "source": "Google AI Blog",
       "category": "company",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "328609b86db602bc62da9cf6fca6a2c5",
-      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "summary": "",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "99abab6ac652c9c65a53e2728d5e7fab",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "summary": "",
-      "published_at": "2026-12-17T15:21:16+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "c80931de23a0657b2693d17bcfa66495",
-      "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
-      "link": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
-      "summary": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 288 experts active per token, 1M-token context. [&#8230;] The post Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model appeared first on MarkTechPost .",
-      "published_at": "2026-12-17T14:14:33+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
       "body_preview": ""
     },
     {
