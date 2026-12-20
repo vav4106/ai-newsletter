@@ -1,6 +1,61 @@
 {
-  "generated_at": "2026-12-20T07:09:31.908556+00:00",
+  "generated_at": "2026-12-20T13:13:32.978482+00:00",
   "articles": [
+    {
+      "id": "4bdde8802e97caee1d121ab54604a6df",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]",
+      "published_at": "2026-12-20T11:59:15+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "40ef9a8c8cac46e50acb66b59b64ff19",
+      "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+      "link": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+      "summary": "",
+      "published_at": "2026-12-20T11:56:11+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "15e0e47df7f3e0167d040587fc67fb01",
+      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+      "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+      "summary": "",
+      "published_at": "2026-12-20T11:15:08+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "cdf1035fab0e76c3c378a5c2aeb95dc0",
+      "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+      "link": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+      "summary": "",
+      "published_at": "2026-12-20T10:35:53+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "9344e9630e75d6efbdab7f684bc996b1",
+      "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+      "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+      "summary": "",
+      "published_at": "2026-12-20T10:00:20+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "337ae994acf393bd68152186a5fd5074",
       "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
@@ -156,39 +211,6 @@
       "body_preview": ""
     },
     {
-      "id": "3bff4b9276c7682fbd7c0308a208ac49",
-      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
-      "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
-      "summary": "",
-      "published_at": "2026-12-19T12:04:45+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "6f942aea53d8ccd7f02dd91ce2872ddb",
-      "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
-      "link": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
-      "summary": "",
-      "published_at": "2026-12-19T11:09:35+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "540bdfd923636ed7d736f670e8ce3095",
-      "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
-      "link": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
-      "summary": "",
-      "published_at": "2026-12-19T10:00:53+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "fbb50a3cf5138cdc5c8f96edbaec5677",
       "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
       "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
@@ -196,17 +218,6 @@
       "published_at": "2026-12-19T09:26:59+00:00",
       "source": "MarkTechPost",
       "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "15c6e00664dbcadc524f45e3b643604a",
-      "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
-      "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
-      "summary": "",
-      "published_at": "2026-12-19T08:50:32+00:00",
-      "source": "The Decoder",
-      "category": "industry",
       "importance": "medium",
       "body_preview": ""
     },
@@ -581,17 +592,6 @@
       "published_at": "2026-12-17T18:29:37+00:00",
       "source": "TechCrunch AI",
       "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "c88c3bcae87fb832268308d1d7232107",
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in [&#8230;]",
-      "published_at": "2026-12-17T18:12:25+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
       "importance": "medium",
       "body_preview": ""
     },
