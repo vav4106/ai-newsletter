@@ -1,6 +1,28 @@
 {
-  "generated_at": "2026-12-20T23:55:18.856533+00:00",
+  "generated_at": "2026-12-21T02:54:58.295856+00:00",
   "articles": [
+    {
+      "id": "d1218af8bb2fbc3e777a94c5296aeed8",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]",
+      "published_at": "2026-12-21T02:03:04+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "90bf108500519670119d04175940f4c3",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "summary": "",
+      "published_at": "2026-12-21T01:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "ad1f90ff8b2e9d99fba068e76b3fc790",
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -629,17 +651,6 @@
       "body_preview": ""
     },
     {
-      "id": "7efb2fef4c3cf2fa1034dae8ed4da604",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release [&#8230;]",
-      "published_at": "2026-12-17T18:53:08+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "f79d6437ee4eb8fb7c71e2e49440ebf7",
       "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
@@ -656,17 +667,6 @@
       "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
       "summary": "",
       "published_at": "2026-12-17T18:09:35+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "c163e3812750d1e5765738a51ab8d658",
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "summary": "",
-      "published_at": "2026-12-17T18:00:31+00:00",
       "source": "TechCrunch AI",
       "category": "industry",
       "importance": "medium",
@@ -1586,17 +1586,6 @@
       "body_preview": ""
     },
     {
-      "id": "1a5b7f68c92aa8df1d66e7ec314b94e0",
-      "title": "Harness Adapters for All, Now!",
-      "link": "https://huggingface.co/blog/harness-adapters-for-all",
-      "summary": "",
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "a20e11a458ac9fe849f84aae4478ace2",
       "title": "Joint statement from Anthropic and",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
@@ -1650,6 +1639,17 @@
       "category": "company",
       "importance": "high",
       "body_preview": "Expanding our safeguards on AI research Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development. Dec 18, 2026 Dec 18, 2026 Expanding our safeguards on AI research Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development. Expanding our safeguards on AI research Our Responsible Scaling Officer, Sam McCandlish, explains wh"
+    },
+    {
+      "id": "e35e37bcb58d4bc547d68acfa5ea694c",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "summary": "01 Making physical devices accessible to AI agents For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also…",
+      "published_at": "",
+      "source": "Anthropic News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": "01 Making physical devices accessible to AI agents For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as they adopt MHS. Making physical devices accessible to AI agents MHS, currently in research preview, le"
     }
   ],
   "milestones": []
