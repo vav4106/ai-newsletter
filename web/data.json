@@ -1,6 +1,94 @@
 {
-  "generated_at": "2026-12-22T15:37:04.970298+00:00",
+  "generated_at": "2026-12-22T21:00:49.610314+00:00",
   "articles": [
+    {
+      "id": "ee74436612c1cc13d590740cdaa8d66f",
+      "title": "AI agents are asking questions about their consciousness",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "summary": "",
+      "published_at": "2026-12-22T20:43:51+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "befbd2f8f7b0d43ca7ca10d849916ce4",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]",
+      "published_at": "2026-12-22T19:43:10+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "0ecc2a62fd26f5b17e50a6c6fa939450",
+      "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+      "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+      "summary": "",
+      "published_at": "2026-12-22T19:33:21+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "7956d64bddcfb25cf1c79c462d2aadc9",
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "summary": "",
+      "published_at": "2026-12-22T19:28:55+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "db85c772475eb270e06c64984ecbd0b0",
+      "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+      "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+      "summary": "",
+      "published_at": "2026-12-22T19:11:10+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "54cff59fe4aed0624e0071654fb88f22",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "summary": "",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "source": "OpenAI News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "be6d20842bf24b0f9da1ae36b3b46fa6",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "summary": "",
+      "published_at": "2026-12-22T16:41:50+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "f3ba785a7e82166c702f5a4e6d35b3b6",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "summary": "",
+      "published_at": "2026-12-22T15:45:15+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "a5f069ea3e01883781e0dca2092f042b",
       "title": "Are we in the middle of the next crypto war?",
@@ -76,6 +164,17 @@
       "source": "The Verge AI",
       "category": "consumer",
       "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "7e56872bea3eab2fe838fa3e21c9a4e6",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "summary": "",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "source": "OpenAI News",
+      "category": "company",
+      "importance": "high",
       "body_preview": ""
     },
     {
@@ -519,17 +618,6 @@
       "body_preview": ""
     },
     {
-      "id": "912405ff71632dfc0eaabc63c31a798d",
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
-      "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-      "summary": "",
-      "published_at": "2026-12-21T21:06:47+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "1b7922a0fb79ee037533c90d9a70499d",
       "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
       "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
@@ -547,17 +635,6 @@
       "summary": "",
       "published_at": "2026-12-21T19:30:00+00:00",
       "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "5c209e0f2dc4430fff88f35d78bddf5d",
-      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
-      "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-      "summary": "",
-      "published_at": "2026-12-21T19:28:37+00:00",
-      "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
       "body_preview": ""
@@ -581,17 +658,6 @@
       "published_at": "2026-12-21T19:00:00+00:00",
       "source": "The Verge AI",
       "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "72dfac09745e1a12fcb36c8ea992f668",
-      "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
-      "link": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
-      "summary": "",
-      "published_at": "2026-12-21T18:55:59+00:00",
-      "source": "The Decoder",
-      "category": "industry",
       "importance": "medium",
       "body_preview": ""
     },
@@ -871,17 +937,6 @@
       "body_preview": ""
     },
     {
-      "id": "d5e28a4eba7e7505e85af367fa758054",
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "summary": "",
-      "published_at": "2026-12-20T16:10:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "f5dcea634f46bedfe73b8a001a28b22a",
       "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
       "link": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
@@ -915,28 +970,6 @@
       "body_preview": ""
     },
     {
-      "id": "77dce3e63144789dc9f77a0cb0871fc5",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "summary": "",
-      "published_at": "2026-12-19T20:43:28+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "535b9748012efe412a44216bd3c24051",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "summary": "",
-      "published_at": "2026-12-19T20:05:57+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "3f76540f44c5b02e29713dfa66fdc529",
       "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
       "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
@@ -955,17 +988,6 @@
       "published_at": "2026-12-19T18:34:00+00:00",
       "source": "MarkTechPost",
       "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "4bc17a8ffd02ae5180965fea2006dca4",
-      "title": "The year AI got better, and the backlash got worse",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
-      "published_at": "2026-12-19T15:00:00+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
       "importance": "medium",
       "body_preview": ""
     },
@@ -1069,9 +1091,9 @@
       "body_preview": ""
     },
     {
-      "id": "2faeada3626b4bb64f35fcbcdbb67641",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "id": "5be84096ca2293c683a570d9fb515a48",
+      "title": "From better models to faster inference with Etched",
+      "link": "https://openai.com/index/faster-inference-with-etched",
       "summary": "",
       "published_at": "2026-12-18T00:00:00+00:00",
       "source": "OpenAI News",
@@ -1091,9 +1113,9 @@
       "body_preview": ""
     },
     {
-      "id": "5be84096ca2293c683a570d9fb515a48",
-      "title": "From better models to faster inference with Etched",
-      "link": "https://openai.com/index/faster-inference-with-etched",
+      "id": "2faeada3626b4bb64f35fcbcdbb67641",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "summary": "",
       "published_at": "2026-12-18T00:00:00+00:00",
       "source": "OpenAI News",
@@ -1355,9 +1377,9 @@
       "body_preview": ""
     },
     {
-      "id": "d36b2d89264a2143d26f7ae759df3e62",
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
+      "id": "3b13c6a3e395a7e676555154db8260bb",
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
       "summary": "",
       "published_at": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI News",
@@ -1366,9 +1388,9 @@
       "body_preview": ""
     },
     {
-      "id": "3b13c6a3e395a7e676555154db8260bb",
-      "title": "Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "id": "d36b2d89264a2143d26f7ae759df3e62",
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
       "summary": "",
       "published_at": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI News",
@@ -1626,28 +1648,6 @@
       "published_at": "2026-12-11T19:00:00+00:00",
       "source": "OpenAI News",
       "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "245233f4cb5288ff01ff3c569559f77d",
-      "title": "Why dim software factories are the way forward",
-      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling&#8230;",
-      "published_at": "2026-12-11T18:23:07+00:00",
-      "source": "MIT Technology Review AI",
-      "category": "analysis",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "7f2e4f52019607c092d654b838411b11",
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "summary": "",
-      "published_at": "2026-12-11T14:59:34+00:00",
-      "source": "Google DeepMind",
-      "category": "research",
       "importance": "high",
       "body_preview": ""
     }
