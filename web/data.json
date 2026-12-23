@@ -1,6 +1,28 @@
 {
-  "generated_at": "2026-12-22T21:00:49.610314+00:00",
+  "generated_at": "2026-12-23T01:05:22.765040+00:00",
   "articles": [
+    {
+      "id": "5eea99b465b341bc99a615df167095ad",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [&#8230;]",
+      "published_at": "2026-12-22T22:54:35+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "625159ddff67cece7782663b40bb2621",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "summary": "",
+      "published_at": "2026-12-22T21:13:30+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "ee74436612c1cc13d590740cdaa8d66f",
       "title": "AI agents are asking questions about their consciousness",
@@ -926,17 +948,6 @@
       "body_preview": ""
     },
     {
-      "id": "b628465eec028b6126395c5704b5e22e",
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "summary": "",
-      "published_at": "2026-12-20T17:26:34+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "f5dcea634f46bedfe73b8a001a28b22a",
       "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
       "link": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
@@ -944,17 +955,6 @@
       "published_at": "2026-12-20T15:20:41+00:00",
       "source": "MarkTechPost",
       "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "4bdde8802e97caee1d121ab54604a6df",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]",
-      "published_at": "2026-12-20T11:59:15+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
       "importance": "medium",
       "body_preview": ""
     },
