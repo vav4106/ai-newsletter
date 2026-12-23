@@ -1,6 +1,94 @@
 {
-  "generated_at": "2026-12-23T14:47:43.988514+00:00",
+  "generated_at": "2026-12-23T20:14:42.327233+00:00",
   "articles": [
+    {
+      "id": "a7cf249726475923acbef3e7df3c8610",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "summary": "",
+      "published_at": "2026-12-23T18:51:10+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "1e55b9d290376deda09e4dd0e8905401",
+      "title": "See the data behind our investigation of deaths at the border",
+      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this information could be broadly useful to a variety of&#8230;",
+      "published_at": "2026-12-23T17:00:00+00:00",
+      "source": "MIT Technology Review AI",
+      "category": "analysis",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "cf82237847e4804d5266cc920dc6f91e",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the&#8230;",
+      "published_at": "2026-12-23T17:00:00+00:00",
+      "source": "MIT Technology Review AI",
+      "category": "analysis",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "cce178225c7f97e17f2e1e640ce33247",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "summary": "",
+      "published_at": "2026-12-23T16:43:29+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "5b05534f9f6532532bed443e64cba108",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]",
+      "published_at": "2026-12-23T16:07:21+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "4ca08c71b7836270d04a280bcf99fe7d",
+      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+      "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+      "summary": "",
+      "published_at": "2026-12-23T15:45:06+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "c377a2354cbcc7dbd3a4b8018bd1790e",
+      "title": "Claude is refusing to do a ton of math now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [&#8230;]",
+      "published_at": "2026-12-23T15:13:22+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "4d3c45424a5d8fef20f13d56c0bb6a98",
+      "title": "Coding agents can pause their own work to rewrite the software that runs them",
+      "link": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+      "summary": "",
+      "published_at": "2026-12-23T15:06:09+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "401eca32f67398cb491594140d4a2a49",
       "title": "Friend’s AI pendant is now $999 per month",
@@ -24,6 +112,17 @@
       "body_preview": ""
     },
     {
+      "id": "2a16988eb3ce7c3f46546aa2698ceb1b",
+      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+      "link": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+      "summary": "",
+      "published_at": "2026-12-23T12:10:16+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
       "id": "b0429a608e2006c0b99e4ae42ab19980",
       "title": "No human in the loop",
       "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
@@ -35,6 +134,17 @@
       "body_preview": ""
     },
     {
+      "id": "58c51d9ce8915244f9d7dc8aba306113",
+      "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+      "link": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+      "summary": "",
+      "published_at": "2026-12-23T11:25:58+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
       "id": "6dc8a6bec0547efa7e43052acf01c912",
       "title": "This $99 phone has a vibe-codable OS",
       "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
@@ -42,6 +152,17 @@
       "published_at": "2026-12-23T10:39:56+00:00",
       "source": "The Verge AI",
       "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "b0bae42bea8faad6079e1f2aa4e4fb5e",
+      "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+      "link": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+      "summary": "",
+      "published_at": "2026-12-23T08:35:56+00:00",
+      "source": "The Decoder",
+      "category": "industry",
       "importance": "medium",
       "body_preview": ""
     },
@@ -376,6 +497,17 @@
       "body_preview": ""
     },
     {
+      "id": "6534cca86a9499a611f40e872baba884",
+      "title": "Animating worlds",
+      "link": "https://openai.com/index/animating-worlds",
+      "summary": "",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "source": "OpenAI News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
       "id": "5eea99b465b341bc99a615df167095ad",
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
@@ -420,6 +552,39 @@
       "body_preview": ""
     },
     {
+      "id": "0ecc2a62fd26f5b17e50a6c6fa939450",
+      "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+      "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+      "summary": "",
+      "published_at": "2026-12-22T19:33:21+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "7956d64bddcfb25cf1c79c462d2aadc9",
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "summary": "",
+      "published_at": "2026-12-22T19:28:55+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "db85c772475eb270e06c64984ecbd0b0",
+      "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+      "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+      "summary": "",
+      "published_at": "2026-12-22T19:11:10+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
       "id": "54cff59fe4aed0624e0071654fb88f22",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -459,6 +624,28 @@
       "summary": "",
       "published_at": "2026-12-22T15:00:00+00:00",
       "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "7e25a447917a9bd750c8c2df66e411ff",
+      "title": "Anthropic filters out select training data that could turn Claude against the company",
+      "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+      "summary": "",
+      "published_at": "2026-12-22T14:47:18+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "13c34bd6748248aec4e665b137f5d417",
+      "title": "Amazon opens its product catalog to AI assistant Instinct",
+      "link": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+      "summary": "",
+      "published_at": "2026-12-22T14:16:48+00:00",
+      "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
       "body_preview": ""
@@ -541,17 +728,6 @@
       "body_preview": ""
     },
     {
-      "id": "9b9b4f4b0d6b0bf7a26f6d19ec23fe7d",
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
-      "published_at": "2026-12-21T23:05:26+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "ee52f29d7baa5a5ff83ac59405883ada",
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -604,17 +780,6 @@
       "source": "MIT Technology Review AI",
       "category": "analysis",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "416232a84fc78abd3ba75f9bdaca0d26",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]",
-      "published_at": "2026-12-21T19:00:00+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
       "body_preview": ""
     },
     {
@@ -783,9 +948,9 @@
       "body_preview": ""
     },
     {
-      "id": "773fb7047a5dc1d94b651a0ca9410fa8",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "id": "e937981d9f6280f3707d005e3e3a4bfb",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "summary": "",
       "published_at": "2026-12-21T00:00:00+00:00",
       "source": "OpenAI News",
@@ -794,9 +959,9 @@
       "body_preview": ""
     },
     {
-      "id": "e937981d9f6280f3707d005e3e3a4bfb",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "id": "773fb7047a5dc1d94b651a0ca9410fa8",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "summary": "",
       "published_at": "2026-12-21T00:00:00+00:00",
       "source": "OpenAI News",
@@ -814,28 +979,6 @@
       "category": "company",
       "importance": "high",
       "body_preview": "01 How we use Claude’s constitution Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude. Claude is becoming more capable and working with more autonomy, including in situations we can’t anticipate and on tasks humans may not always check. This makes Claude’s character all the more important. We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy. The constitution sets out these standards and explains our reasoning. The new version (v2) i"
-    },
-    {
-      "id": "ad1f90ff8b2e9d99fba068e76b3fc790",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "summary": "",
-      "published_at": "2026-12-20T21:48:42+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "714218de8407a00e67067401f33b1d18",
-      "title": "US Senate passes new chip export controls",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "summary": "",
-      "published_at": "2026-12-20T21:05:06+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
     },
     {
       "id": "f5dcea634f46bedfe73b8a001a28b22a",
@@ -1267,9 +1410,9 @@
       "body_preview": ""
     },
     {
-      "id": "3b13c6a3e395a7e676555154db8260bb",
-      "title": "Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "id": "d36b2d89264a2143d26f7ae759df3e62",
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
       "summary": "",
       "published_at": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI News",
@@ -1278,9 +1421,9 @@
       "body_preview": ""
     },
     {
-      "id": "d36b2d89264a2143d26f7ae759df3e62",
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
+      "id": "3b13c6a3e395a7e676555154db8260bb",
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
       "summary": "",
       "published_at": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI News",
@@ -1487,28 +1630,6 @@
       "body_preview": ""
     },
     {
-      "id": "8660bcf0963e5cfd8f1044344d4f6c56",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;",
-      "published_at": "2026-12-14T10:00:00+00:00",
-      "source": "MIT Technology Review AI",
-      "category": "analysis",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "247448001e5ddb6f78a013afd0165ff3",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "summary": "",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
       "id": "8a092d331e32d4c190025799c3c94ff5",
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
@@ -1520,133 +1641,12 @@
       "body_preview": ""
     },
     {
-      "id": "b319153372105718fbb861109b50d18d",
-      "title": "How teams across MIXI build software with Codex",
-      "link": "https://openai.com/business/customer-stories/mixi-codex",
+      "id": "247448001e5ddb6f78a013afd0165ff3",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "summary": "",
       "published_at": "2026-12-14T00:00:00+00:00",
       "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "648ac88ec81f35823b0eca83a008af2a",
-      "title": "Introducing GPT‑6.3 Astra",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "summary": "",
-      "published_at": "2026-12-11T19:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "245233f4cb5288ff01ff3c569559f77d",
-      "title": "Why dim software factories are the way forward",
-      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling&#8230;",
-      "published_at": "2026-12-11T18:23:07+00:00",
-      "source": "MIT Technology Review AI",
-      "category": "analysis",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "7f2e4f52019607c092d654b838411b11",
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "summary": "",
-      "published_at": "2026-12-11T14:59:34+00:00",
-      "source": "Google DeepMind",
-      "category": "research",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "fcd6318084a7fc06d119051a0948ca89",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "summary": "",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "7dba6dca489f4cf0f7800ed7bc4ceb79",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "link": "https://huggingface.co/blog/training-swarms-part-2",
-      "summary": "",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "f00a490fe5482d7d75e99e7061317576",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "link": "https://huggingface.co/blog/hf-s3ream",
-      "summary": "",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "3c5a453cca64c7d52ae6cee26822b89c",
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "summary": "",
-      "published_at": "2026-12-10T17:06:40+00:00",
-      "source": "Google DeepMind",
-      "category": "research",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "b08a59963a280c90fbe154c6e4de9281",
-      "title": "New updates to SynthID Detector",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "published_at": "2026-12-10T17:00:00+00:00",
-      "source": "Google AI Blog",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "f1e07757abbce8840941101be549cc05",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "published_at": "2026-12-10T17:00:00+00:00",
-      "source": "Google AI Blog",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "520948494d9dbec5a2f482e897f09ee3",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "published_at": "2026-12-10T17:00:00+00:00",
-      "source": "Google AI Blog",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "6983c5eb18278f03d7f1e9e01d33bb52",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "summary": "A barn in a grass field",
-      "published_at": "2026-12-10T16:00:00+00:00",
-      "source": "Google AI Blog",
       "category": "company",
       "importance": "high",
       "body_preview": ""
