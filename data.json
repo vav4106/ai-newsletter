@@ -1,6 +1,50 @@
 {
-  "generated_at": "2026-12-23T07:05:47.109617+00:00",
+  "generated_at": "2026-12-23T14:47:43.988514+00:00",
   "articles": [
+    {
+      "id": "401eca32f67398cb491594140d4a2a49",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [&#8230;]",
+      "published_at": "2026-12-23T14:03:21+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "99b7406fbaaf73fc673bf335a06c6b87",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before [&#8230;]",
+      "published_at": "2026-12-23T12:30:00+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "b0429a608e2006c0b99e4ae42ab19980",
+      "title": "No human in the loop",
+      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by [&#8230;]",
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "6dc8a6bec0547efa7e43052acf01c912",
+      "title": "This $99 phone has a vibe-codable OS",
+      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS [&#8230;]",
+      "published_at": "2026-12-23T10:39:56+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "bcd044889daf8c4ca135179a0521396e",
       "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
@@ -376,39 +420,6 @@
       "body_preview": ""
     },
     {
-      "id": "0ecc2a62fd26f5b17e50a6c6fa939450",
-      "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
-      "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
-      "summary": "",
-      "published_at": "2026-12-22T19:33:21+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "7956d64bddcfb25cf1c79c462d2aadc9",
-      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
-      "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
-      "summary": "",
-      "published_at": "2026-12-22T19:28:55+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "db85c772475eb270e06c64984ecbd0b0",
-      "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
-      "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-      "summary": "",
-      "published_at": "2026-12-22T19:11:10+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "54cff59fe4aed0624e0071654fb88f22",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -448,39 +459,6 @@
       "summary": "",
       "published_at": "2026-12-22T15:00:00+00:00",
       "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "7e25a447917a9bd750c8c2df66e411ff",
-      "title": "Anthropic filters out select training data that could turn Claude against the company",
-      "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
-      "summary": "",
-      "published_at": "2026-12-22T14:47:18+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "13c34bd6748248aec4e665b137f5d417",
-      "title": "Amazon opens its product catalog to AI assistant Instinct",
-      "link": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
-      "summary": "",
-      "published_at": "2026-12-22T14:16:48+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "eb0cd56527029b2479ba4160d44c0874",
-      "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
-      "link": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
-      "summary": "",
-      "published_at": "2026-12-22T14:12:59+00:00",
-      "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
       "body_preview": ""
@@ -530,17 +508,6 @@
       "body_preview": ""
     },
     {
-      "id": "1fe7152e59286b8c0ccb437317bf2fd2",
-      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
-      "link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
-      "summary": "",
-      "published_at": "2026-12-22T11:47:55+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "73bea248bbfc63358e8e6ec1e566c153",
       "title": "Meta Muses can now talk to each other",
       "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
@@ -560,39 +527,6 @@
       "source": "MIT Technology Review AI",
       "category": "analysis",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "00c9c9929f30485295c9696d699f4b62",
-      "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
-      "link": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
-      "summary": "",
-      "published_at": "2026-12-22T09:40:04+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "c91805c0e1d68c419746184444a40761",
-      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
-      "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-      "summary": "",
-      "published_at": "2026-12-22T08:32:23+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "47ac2fe5021fb69a4557e487a3cfa57e",
-      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
-      "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-      "summary": "",
-      "published_at": "2026-12-22T08:25:09+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
       "body_preview": ""
     },
     {
@@ -772,17 +706,6 @@
       "body_preview": ""
     },
     {
-      "id": "fba2dd6d1c4be998714a576c2c01ed29",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the [&#8230;]",
-      "published_at": "2026-12-21T15:00:00+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "20b6df25713da7c71a5658525baabb88",
       "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
       "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
@@ -816,28 +739,6 @@
       "body_preview": ""
     },
     {
-      "id": "247671bcf025e8150d450bf1da182fa2",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which [&#8230;]",
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "7b1d13a7fd7a29e91041c0d3aa53cf7e",
-      "title": "When we look at AI all we see is ourselves",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips [&#8230;]",
-      "published_at": "2026-12-21T12:00:00+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "ad157489fccbc08b42e93a36ff42946c",
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
       "link": "https://openai.com/index/gpt-ada-physics",
@@ -867,17 +768,6 @@
       "published_at": "2026-12-21T04:24:45+00:00",
       "source": "MarkTechPost",
       "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "d1218af8bb2fbc3e777a94c5296aeed8",
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]",
-      "published_at": "2026-12-21T02:03:04+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
       "importance": "medium",
       "body_preview": ""
     },
@@ -1647,6 +1537,116 @@
       "summary": "",
       "published_at": "2026-12-11T19:00:00+00:00",
       "source": "OpenAI News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "245233f4cb5288ff01ff3c569559f77d",
+      "title": "Why dim software factories are the way forward",
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling&#8230;",
+      "published_at": "2026-12-11T18:23:07+00:00",
+      "source": "MIT Technology Review AI",
+      "category": "analysis",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "7f2e4f52019607c092d654b838411b11",
+      "title": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "summary": "",
+      "published_at": "2026-12-11T14:59:34+00:00",
+      "source": "Google DeepMind",
+      "category": "research",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "fcd6318084a7fc06d119051a0948ca89",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "summary": "",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "source": "OpenAI News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "7dba6dca489f4cf0f7800ed7bc4ceb79",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "link": "https://huggingface.co/blog/training-swarms-part-2",
+      "summary": "",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "category": "tools",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "f00a490fe5482d7d75e99e7061317576",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "link": "https://huggingface.co/blog/hf-s3ream",
+      "summary": "",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "category": "tools",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "3c5a453cca64c7d52ae6cee26822b89c",
+      "title": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "summary": "",
+      "published_at": "2026-12-10T17:06:40+00:00",
+      "source": "Google DeepMind",
+      "category": "research",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "b08a59963a280c90fbe154c6e4de9281",
+      "title": "New updates to SynthID Detector",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "source": "Google AI Blog",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "f1e07757abbce8840941101be549cc05",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "source": "Google AI Blog",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "520948494d9dbec5a2f482e897f09ee3",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "source": "Google AI Blog",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "6983c5eb18278f03d7f1e9e01d33bb52",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "summary": "A barn in a grass field",
+      "published_at": "2026-12-10T16:00:00+00:00",
+      "source": "Google AI Blog",
       "category": "company",
       "importance": "high",
       "body_preview": ""
