@@ -1,6 +1,127 @@
 {
-  "generated_at": "2026-12-24T06:29:13.976844+00:00",
+  "generated_at": "2026-12-24T14:13:35.245578+00:00",
   "articles": [
+    {
+      "id": "8f427e5e3a5389835b59a851a8ab1694",
+      "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+      "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+      "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost appeared first on MarkTechPost .",
+      "published_at": "2026-12-24T13:59:18+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "39ffc554c27d986075798d7d21edddb9",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
+      "published_at": "2026-12-24T13:08:03+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "acf66b6e403cd20e73c1121aaa29ff47",
+      "title": "The night sky is not your server farm",
+      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]",
+      "published_at": "2026-12-24T12:00:00+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "4e71110041e43afc5ce464f4868431a4",
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "summary": "",
+      "published_at": "2026-12-24T11:46:27+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "8daf7d65b670d967da0f2a5b25e52be8",
+      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+      "link": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "summary": "",
+      "published_at": "2026-12-24T11:23:16+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "5782d8f50b13299f6e87c9d8a789a038",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [&#8230;]",
+      "published_at": "2026-12-24T10:50:37+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "451611f1f5ef8fd360e4347f0bbb09b7",
+      "title": "AI is giving people an extreme case of future shock",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;",
+      "published_at": "2026-12-24T10:00:00+00:00",
+      "source": "MIT Technology Review AI",
+      "category": "analysis",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "043a142d78ad93f7fb63974f79e2716e",
+      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+      "link": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+      "summary": "",
+      "published_at": "2026-12-24T09:55:58+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "61adcd1c773c50d7df4ec8f201239752",
+      "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+      "link": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+      "summary": "",
+      "published_at": "2026-12-24T09:45:30+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "9b63b6adc9ad38f80e44e9e81d01afb6",
+      "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+      "link": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+      "summary": "",
+      "published_at": "2026-12-24T08:50:06+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "6ccaca60200c6b500dc2bc984fc718dc",
+      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+      "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+      "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost .",
+      "published_at": "2026-12-24T06:45:15+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "4f3c15d5fa7783a7ebf057eeb99169b4",
       "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
@@ -530,17 +651,6 @@
       "body_preview": ""
     },
     {
-      "id": "b0bae42bea8faad6079e1f2aa4e4fb5e",
-      "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
-      "link": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
-      "summary": "",
-      "published_at": "2026-12-23T08:35:56+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "6534cca86a9499a611f40e872baba884",
       "title": "Animating worlds",
       "link": "https://openai.com/index/animating-worlds",
@@ -596,50 +706,6 @@
       "body_preview": ""
     },
     {
-      "id": "befbd2f8f7b0d43ca7ca10d849916ce4",
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]",
-      "published_at": "2026-12-22T19:43:10+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "0ecc2a62fd26f5b17e50a6c6fa939450",
-      "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
-      "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
-      "summary": "",
-      "published_at": "2026-12-22T19:33:21+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "7956d64bddcfb25cf1c79c462d2aadc9",
-      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
-      "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
-      "summary": "",
-      "published_at": "2026-12-22T19:28:55+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "db85c772475eb270e06c64984ecbd0b0",
-      "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
-      "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-      "summary": "",
-      "published_at": "2026-12-22T19:11:10+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "54cff59fe4aed0624e0071654fb88f22",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -684,17 +750,6 @@
       "body_preview": ""
     },
     {
-      "id": "7e25a447917a9bd750c8c2df66e411ff",
-      "title": "Anthropic filters out select training data that could turn Claude against the company",
-      "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
-      "summary": "",
-      "published_at": "2026-12-22T14:47:18+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "2a7fb1c95ea46611b40f399a76326d01",
       "title": "Bringing real-time security oversight to AI agents",
       "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
@@ -717,17 +772,6 @@
       "body_preview": ""
     },
     {
-      "id": "f4ed3e03670e1828167da3e209771164",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
-      "published_at": "2026-12-22T13:27:18+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "7e56872bea3eab2fe838fa3e21c9a4e6",
       "title": "An update on OpenAI’s approach to safety cases",
       "link": "https://openai.com/index/openai-safety-cases-update",
@@ -736,17 +780,6 @@
       "source": "OpenAI News",
       "category": "company",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "73bea248bbfc63358e8e6ec1e566c153",
-      "title": "Meta Muses can now talk to each other",
-      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]",
-      "published_at": "2026-12-22T10:41:22+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
       "body_preview": ""
     },
     {
@@ -1077,28 +1110,6 @@
       "source": "Google AI Blog",
       "category": "company",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "536a456b889c825a81d5c7545302bcc5",
-      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
-      "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
-      "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model appeared first on MarkTechPost .",
-      "published_at": "2026-12-18T14:43:28+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "0d0c24f2309d28284d44dd24cf32b598",
-      "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
-      "link": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
-      "summary": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs. The post Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To appeared first on MarkTechPost .",
-      "published_at": "2026-12-18T11:58:44+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
       "body_preview": ""
     },
     {
@@ -1593,17 +1604,6 @@
       "published_at": "2026-12-14T20:00:00+00:00",
       "source": "OpenAI News",
       "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "4861a2f2e7b2cffd42c51a2474f8bfa4",
-      "title": "We might be easier to clone than we think",
-      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;",
-      "published_at": "2026-12-14T18:07:49+00:00",
-      "source": "MIT Technology Review AI",
-      "category": "analysis",
       "importance": "high",
       "body_preview": ""
     },
