@@ -1,6 +1,83 @@
 {
-  "generated_at": "2026-12-26T08:42:23.977374+00:00",
+  "generated_at": "2026-12-26T15:18:32.755304+00:00",
   "articles": [
+    {
+      "id": "b61c4f7e5e1cf1261b49fb8075d81e82",
+      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+      "summary": "",
+      "published_at": "2026-12-26T13:36:24+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "c12abb4db76574a0c858abc3b94c78bb",
+      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "summary": "",
+      "published_at": "2026-12-26T11:32:50+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "9b1a55bc8e240224984c6b7c1feaa58e",
+      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+      "link": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+      "summary": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost .",
+      "published_at": "2026-12-26T11:16:24+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "414b1d66dea299b5f14e410aeb957847",
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+      "link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "summary": "",
+      "published_at": "2026-12-26T10:19:36+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "f3a626f787d92d76235919f1902218a4",
+      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+      "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+      "summary": "",
+      "published_at": "2026-12-26T09:48:43+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "7a177ef0c0286f0587300da406719fd1",
+      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+      "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+      "summary": "",
+      "published_at": "2026-12-26T09:34:32+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "b1ba63456e2935ef998e1d13277a5290",
+      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+      "link": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+      "summary": "",
+      "published_at": "2026-12-26T09:34:13+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "9bcfaf93db6779398668c6c8e69188e4",
       "title": "Researchers test AI agents on cloning popular open-source software without source code",
@@ -57,28 +134,6 @@
       "body_preview": ""
     },
     {
-      "id": "6cf6977629d60ba49a9f7c64db71d434",
-      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
-      "link": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
-      "summary": "",
-      "published_at": "2026-12-25T14:43:05+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "1861bc30b0af6cfd1afb4b069d0df966",
-      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-      "link": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-      "summary": "",
-      "published_at": "2026-12-25T14:32:20+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "51fe5ffbfb45d1e98917a3a253d95363",
       "title": "Jensen Huang and the dark side of the founder myth",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
@@ -86,39 +141,6 @@
       "published_at": "2026-12-25T12:00:00+00:00",
       "source": "The Verge AI",
       "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "0af0298b67e182a9b0144019f3197f87",
-      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
-      "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
-      "summary": "",
-      "published_at": "2026-12-25T10:15:53+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "0fdc09033ffa2fbbabc6c7c3bded60c1",
-      "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
-      "link": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
-      "summary": "",
-      "published_at": "2026-12-25T09:20:41+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "168c6f65969b3b00501044cc057b3d0d",
-      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-      "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-      "summary": "",
-      "published_at": "2026-12-25T08:00:10+00:00",
-      "source": "The Decoder",
-      "category": "industry",
       "importance": "medium",
       "body_preview": ""
     },
@@ -151,17 +173,6 @@
       "summary": "",
       "published_at": "2026-12-24T16:01:28+00:00",
       "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "4c198cc7a7f01e7630eb4d15faf79b2c",
-      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-      "link": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-      "summary": "",
-      "published_at": "2026-12-24T15:01:33+00:00",
-      "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
       "body_preview": ""
@@ -755,17 +766,6 @@
       "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
       "summary": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI&#8217;s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall appeared first on MarkTechPost .",
       "published_at": "2026-12-19T09:26:59+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "dde0bdc1088a397a334de8ad7dc595c1",
-      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
-      "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
-      "summary": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index. The post Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute appeared first on MarkTechPost .",
-      "published_at": "2026-12-19T01:33:27+00:00",
       "source": "MarkTechPost",
       "category": "research",
       "importance": "medium",
