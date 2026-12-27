@@ -1,6 +1,83 @@
 {
-  "generated_at": "2026-12-27T08:40:48.930396+00:00",
+  "generated_at": "2026-12-27T15:38:42.623262+00:00",
   "articles": [
+    {
+      "id": "6fe3c6f0b2ed6509787883ed0eec1dac",
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "summary": "",
+      "published_at": "2026-12-27T15:09:44+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "0a2d3b9ffff1ac32f95494c3a6af6832",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary": "",
+      "published_at": "2026-12-27T14:50:31+00:00",
+      "source": "Google DeepMind",
+      "category": "research",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "31295ed0cbefcd78a24a84f029a062dc",
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "summary": "",
+      "published_at": "2026-12-27T14:19:17+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "0287f681aa6fff9b4270b4c878df9401",
+      "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+      "link": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+      "summary": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the numbers, the training code and how it compares with small-model peers. The post Meet Superintelligence 1: A 72.9M Reasoning Model appeared first on MarkTechPost .",
+      "published_at": "2026-12-27T10:47:20+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "6b71e9671c11402b98ff64d6e1ae9235",
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "summary": "",
+      "published_at": "2026-12-27T10:45:24+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "3acc0324bd1d12e144e2027b8de3e23e",
+      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+      "link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+      "summary": "",
+      "published_at": "2026-12-27T09:54:10+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "e77c7b40b0fb7fe72416a5697390dc10",
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "summary": "",
+      "published_at": "2026-12-27T09:50:42+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "a388429c7ce70fb7f512da4576dd9c6e",
       "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
@@ -112,67 +189,12 @@
       "body_preview": ""
     },
     {
-      "id": "7a177ef0c0286f0587300da406719fd1",
-      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-      "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-      "summary": "",
-      "published_at": "2026-12-26T09:34:32+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "b1ba63456e2935ef998e1d13277a5290",
-      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-      "link": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-      "summary": "",
-      "published_at": "2026-12-26T09:34:13+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "9bcfaf93db6779398668c6c8e69188e4",
-      "title": "Researchers test AI agents on cloning popular open-source software without source code",
-      "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-      "summary": "",
-      "published_at": "2026-12-26T08:12:33+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "716e8a71b96deaf92686455e638e5cf6",
-      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-      "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-      "summary": "",
-      "published_at": "2026-12-26T08:00:06+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "7c1b923f4cd34f319119a93ee2f9c5ef",
       "title": "2026 was the year AI pace-quitting became a thing",
       "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "summary": "",
       "published_at": "2026-12-25T23:25:29+00:00",
       "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "d7d747ffc706dfc60ae09d6170c5ff46",
-      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-      "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-      "summary": "",
-      "published_at": "2026-12-25T19:35:47+00:00",
-      "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
       "body_preview": ""
@@ -755,17 +777,6 @@
       "link": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
       "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on MarkTechPost .",
       "published_at": "2026-12-20T06:17:58+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "3f76540f44c5b02e29713dfa66fdc529",
-      "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
-      "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
-      "summary": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost .",
-      "published_at": "2026-12-19T19:11:05+00:00",
       "source": "MarkTechPost",
       "category": "research",
       "importance": "medium",
