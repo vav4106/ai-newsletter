@@ -1,6 +1,28 @@
 {
-  "generated_at": "2026-12-27T02:03:59.429959+00:00",
+  "generated_at": "2026-12-27T08:40:48.930396+00:00",
   "articles": [
+    {
+      "id": "a388429c7ce70fb7f512da4576dd9c6e",
+      "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+      "link": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+      "summary": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each. The post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost .",
+      "published_at": "2026-12-27T06:28:19+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "1c9447e1cb82187274ae3e4aeb61f591",
+      "title": "Meet Orion: A New Superhuman Optimization Software",
+      "link": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+      "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems. The post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost .",
+      "published_at": "2026-12-27T05:43:54+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "43e8aa5fe5649e28c17fc8a9dca3ffbd",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -744,28 +766,6 @@
       "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
       "summary": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost .",
       "published_at": "2026-12-19T19:11:05+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "aea66dcac98264bd04b0dbf2faedd3bd",
-      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
-      "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
-      "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost .",
-      "published_at": "2026-12-19T18:34:00+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "fbb50a3cf5138cdc5c8f96edbaec5677",
-      "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
-      "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
-      "summary": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI&#8217;s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall appeared first on MarkTechPost .",
-      "published_at": "2026-12-19T09:26:59+00:00",
       "source": "MarkTechPost",
       "category": "research",
       "importance": "medium",
