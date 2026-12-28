@@ -1,23 +1,144 @@
 {
-  "generated_at": "2026-12-28T11:11:41.572267+00:00",
+  "generated_at": "2026-12-28T21:31:07.589390+00:00",
   "articles": [
     {
-      "id": "84bdbb1f880f8cfe08c6511bdcecb197",
-      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-      "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+      "id": "11dd1be6eaaddcb58ffaca14e1338cf6",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "summary": "",
-      "published_at": "2026-12-28T10:24:36+00:00",
+      "published_at": "2026-12-28T20:33:01+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "b63de32e3a410e2999ff6ec584fdf3cc",
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "summary": "",
+      "published_at": "2026-12-28T18:41:12+00:00",
       "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
       "body_preview": ""
     },
     {
-      "id": "8f3d58ee958a70d0cefa798b97b5ba80",
-      "title": "Deepmind-Forscher: Warum erst bessere KI-Koordination die Wirtschaft umkrempeln könnte",
-      "link": "https://the-decoder.com/deepmind-forscher-warum-erst-bessere-ki-koordination-die-wirtschaft-umkrempeln-konnte/",
+      "id": "2a88414ce1baf1a1816821595513345c",
+      "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
+      "link": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+      "summary": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost .",
+      "published_at": "2026-12-28T16:51:35+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "e2c116ba1dae18525029256e57792d73",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "published_at": "2026-12-28T16:00:00+00:00",
+      "source": "Google AI Blog",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "75ceb25faab2206012673019bbd3d765",
+      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
       "summary": "",
-      "published_at": "2026-12-28T10:16:06+00:00",
+      "published_at": "2026-12-28T15:38:17+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "1b3291b621132528a59577b39e06f312",
+      "title": "Users could be liable for what AI agents do, even when they have little control over them",
+      "link": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+      "summary": "",
+      "published_at": "2026-12-28T15:14:57+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "e325b1eca90ec78399ae4ee9b09d0db2",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [&#8230;]",
+      "published_at": "2026-12-28T15:13:10+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "57e0e703c6fbefa184090618ba20e53d",
+      "title": "I’m ready to hand my inbox over to AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]",
+      "published_at": "2026-12-28T13:00:00+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "28c94938299f8a7996a1e09ddc7452d6",
+      "title": "The year AI broke our faith in the written world",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. [&#8230;]",
+      "published_at": "2026-12-28T12:30:00+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "7966b5a36a69c52aa12b314120b41b34",
+      "title": "The AI race to where?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development [&#8230;]",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "source": "The Verge AI",
+      "category": "consumer",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "135bb01c2cec61b72fb924733ecc981b",
+      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "summary": "",
+      "published_at": "2026-12-28T11:45:23+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "1ad3e9fc1925952319409e56b317e9f3",
+      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+      "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "summary": "",
+      "published_at": "2026-12-28T11:11:06+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "84bdbb1f880f8cfe08c6511bdcecb197",
+      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+      "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+      "summary": "",
+      "published_at": "2026-12-28T10:24:36+00:00",
       "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
@@ -145,39 +266,6 @@
       "body_preview": ""
     },
     {
-      "id": "6b71e9671c11402b98ff64d6e1ae9235",
-      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-      "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-      "summary": "",
-      "published_at": "2026-12-27T10:45:24+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "3acc0324bd1d12e144e2027b8de3e23e",
-      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
-      "link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-      "summary": "",
-      "published_at": "2026-12-27T09:54:10+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "e77c7b40b0fb7fe72416a5697390dc10",
-      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
-      "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-      "summary": "",
-      "published_at": "2026-12-27T09:50:42+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "a388429c7ce70fb7f512da4576dd9c6e",
       "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
       "link": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
@@ -206,17 +294,6 @@
       "summary": "",
       "published_at": "2026-12-26T21:30:32+00:00",
       "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "a89bdc4dcd774c2225a966296b47deaa",
-      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-      "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
-      "summary": "",
-      "published_at": "2026-12-26T19:10:36+00:00",
-      "source": "The Decoder",
       "category": "industry",
       "importance": "medium",
       "body_preview": ""
@@ -464,50 +541,6 @@
       "body_preview": ""
     },
     {
-      "id": "c377a2354cbcc7dbd3a4b8018bd1790e",
-      "title": "Claude is refusing to do a ton of math now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [&#8230;]",
-      "published_at": "2026-12-23T15:13:22+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "401eca32f67398cb491594140d4a2a49",
-      "title": "Friend’s AI pendant is now $999 per month",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [&#8230;]",
-      "published_at": "2026-12-23T14:03:21+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "99b7406fbaaf73fc673bf335a06c6b87",
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before [&#8230;]",
-      "published_at": "2026-12-23T12:30:00+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "b0429a608e2006c0b99e4ae42ab19980",
-      "title": "No human in the loop",
-      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by [&#8230;]",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "source": "The Verge AI",
-      "category": "consumer",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "6534cca86a9499a611f40e872baba884",
       "title": "Animating worlds",
       "link": "https://openai.com/index/animating-worlds",
@@ -651,17 +684,6 @@
       "body_preview": ""
     },
     {
-      "id": "ee52f29d7baa5a5ff83ac59405883ada",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "summary": "",
-      "published_at": "2026-12-21T21:55:48+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "f252c004729e014b5805234e26c10dca",
       "title": "Why biologists sense an AI reckoning ahead",
       "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
@@ -736,17 +758,6 @@
       "source": "OpenAI News",
       "category": "company",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "312dc46e6a4f01ebd7aabe07aa0c0332",
-      "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
-      "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
-      "summary": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost .",
-      "published_at": "2026-12-21T04:24:45+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
       "body_preview": ""
     },
     {
@@ -1275,50 +1286,6 @@
       "source": "Hugging Face Blog",
       "category": "tools",
       "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "1e0022393962dd6de46419706d121481",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "summary": "",
-      "published_at": "2026-12-14T20:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "fcc1c68c584f5a0fd6f1c8070243f7e1",
-      "title": "Meet Skydive",
-      "link": "https://openai.com/index/meet-skydive",
-      "summary": "",
-      "published_at": "2026-12-14T18:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "7e5d6f70b89d64435522726113704865",
-      "title": "Is insurance the answer?",
-      "link": "https://openai.com/index/is-insurance-the-answer",
-      "summary": "",
-      "published_at": "2026-12-14T18:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "fbc4e6a014f57f154b889ce5229b4df9",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "link": "https://openai.com/index/preserving-human-understanding",
-      "summary": "",
-      "published_at": "2026-12-14T12:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
       "body_preview": ""
     },
     {
