@@ -1,6 +1,50 @@
 {
-  "generated_at": "2026-12-28T21:31:07.589390+00:00",
+  "generated_at": "2026-12-29T03:55:13.206220+00:00",
   "articles": [
+    {
+      "id": "837198c4bc333f2d077b4b4c98149d99",
+      "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+      "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+      "summary": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published. The post Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon appeared first on MarkTechPost .",
+      "published_at": "2026-12-29T03:48:13+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "facc664ac4b05f8678666278fb8a1c4b",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "",
+      "published_at": "2026-12-28T22:30:28+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "76df192c768e56e6ab2aca56c64c4a3e",
+      "title": "What Is a Token Factory? How It Works, Costs and Limits",
+      "link": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+      "summary": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider. The post What Is a Token Factory? How It Works, Costs and Limits appeared first on MarkTechPost .",
+      "published_at": "2026-12-28T21:47:17+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "22f371d27ce55f63d3b3d1db822591e7",
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "",
+      "published_at": "2026-12-28T21:27:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "11dd1be6eaaddcb58ffaca14e1338cf6",
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -442,28 +486,6 @@
       "body_preview": ""
     },
     {
-      "id": "6ccaca60200c6b500dc2bc984fc718dc",
-      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
-      "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
-      "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost .",
-      "published_at": "2026-12-24T06:45:15+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "4f3c15d5fa7783a7ebf057eeb99169b4",
-      "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
-      "link": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
-      "summary": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers. The post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus appeared first on MarkTechPost .",
-      "published_at": "2026-12-24T06:13:54+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "451ac0edb344475038dd7ee89a0b1fe4",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -618,17 +640,6 @@
       "body_preview": ""
     },
     {
-      "id": "a5f069ea3e01883781e0dca2092f042b",
-      "title": "Are we in the middle of the next crypto war?",
-      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "summary": "",
-      "published_at": "2026-12-22T15:00:00+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "2a7fb1c95ea46611b40f399a76326d01",
       "title": "Bringing real-time security oversight to AI agents",
       "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
@@ -637,17 +648,6 @@
       "source": "Google DeepMind",
       "category": "research",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "e9d7136e29bf3f3d8bcf1df236c698e2",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "summary": "",
-      "published_at": "2026-12-22T13:33:18+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
       "body_preview": ""
     },
     {
@@ -1264,28 +1264,6 @@
       "source": "OpenAI News",
       "category": "company",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "329c892bc4e1c889f520a1e8ee4c0bb7",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "link": "https://huggingface.co/blog/diffusersjs",
-      "summary": "",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "91b73b6dc4ad34e83e9e5b5f87c7a48e",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "link": "https://huggingface.co/blog/phonon-small",
-      "summary": "",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
       "body_preview": ""
     },
     {
