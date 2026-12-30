@@ -1,6 +1,61 @@
 {
-  "generated_at": "2026-12-30T15:12:45.207949+00:00",
+  "generated_at": "2026-12-30T21:25:50.493105+00:00",
   "articles": [
+    {
+      "id": "8e265515156d04284e1b82c74f01765f",
+      "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+      "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "summary": "",
+      "published_at": "2026-12-30T18:17:47+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "aded02370f7e9a87a562bfb0d70388e6",
+      "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+      "link": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+      "summary": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed. The post Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents appeared first on MarkTechPost .",
+      "published_at": "2026-12-30T18:15:29+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "aedf975820db012631a8c98103cad390",
+      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+      "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "summary": "",
+      "published_at": "2026-12-30T17:35:15+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "03eecb3b6b3bdbf7677a0ef75d441012",
+      "title": "When AI agents call, South Korea says it's OK to hang up",
+      "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "summary": "",
+      "published_at": "2026-12-30T16:38:56+00:00",
+      "source": "The Decoder",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "f57f96a960c88a366252be7e16ad1a0c",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "summary": "",
+      "published_at": "2026-12-30T15:27:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "c620aea73e56c4c60d3078574aace30e",
       "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
@@ -618,39 +673,6 @@
       "body_preview": ""
     },
     {
-      "id": "d3bbd0fc4150525ecaef7196106db891",
-      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
-      "link": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
-      "summary": "",
-      "published_at": "2026-12-29T11:00:10+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "06d581af07c4c66b519589fd5bc92bf0",
-      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-      "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
-      "summary": "",
-      "published_at": "2026-12-29T10:16:13+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "82110e7b5b371f597a5c8236d531843e",
-      "title": "Amazon's Health AI points out potential security flaws in its own code",
-      "link": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
-      "summary": "",
-      "published_at": "2026-12-29T10:01:39+00:00",
-      "source": "The Decoder",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "837198c4bc333f2d077b4b4c98149d99",
       "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
       "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
@@ -816,17 +838,6 @@
       "body_preview": ""
     },
     {
-      "id": "a388429c7ce70fb7f512da4576dd9c6e",
-      "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
-      "link": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
-      "summary": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each. The post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost .",
-      "published_at": "2026-12-27T06:28:19+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "43e8aa5fe5649e28c17fc8a9dca3ffbd",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -920,17 +931,6 @@
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "summary": "",
       "published_at": "2026-12-23T18:51:10+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "f2c3b2f96b59560261fc764144b8498d",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "summary": "",
-      "published_at": "2026-12-23T18:12:10+00:00",
       "source": "TechCrunch AI",
       "category": "industry",
       "importance": "medium",
@@ -1355,39 +1355,6 @@
       "body_preview": ""
     },
     {
-      "id": "da131d25a845a1fa88b11e0640b9dba9",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "summary": "",
-      "published_at": "2026-12-16T20:03:38+00:00",
-      "source": "Google DeepMind",
-      "category": "research",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "12ea5029616ad7c788096724020bf412",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "summary": "",
-      "published_at": "2026-12-16T16:00:35+00:00",
-      "source": "Google DeepMind",
-      "category": "research",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "fa6ef8ff5ba032c2aecc91547591122f",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "summary": "Gemini Titanium logo on a metallic blue background",
-      "published_at": "2026-12-16T16:00:00+00:00",
-      "source": "Google AI Blog",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
       "id": "a20e11a458ac9fe849f84aae4478ace2",
       "title": "Joint statement from Anthropic and",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
@@ -1650,6 +1617,39 @@
       "category": "company",
       "importance": "high",
       "body_preview": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement. He has also advised the US government on national security and arms control. “I am honored to join Anthropic’s Long-Term Benefit Trust and to help the company deliver on its public benefit mission,” said Stubbs. “I use AI tools in my research every day and see what they make possible, and as an educator I have confronted some of the hard"
+    },
+    {
+      "id": "1cb6528f14c9c715e9198a90d45412e3",
+      "title": "Investing in the public benefit",
+      "link": "https://www.anthropic.com/news/public-benefit-fund",
+      "summary": "",
+      "published_at": "",
+      "source": "Anthropic News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "1d1bc8c11cea9501856f01a2ad169e00",
+      "title": "An update on independent evaluators",
+      "link": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+      "summary": "",
+      "published_at": "",
+      "source": "Anthropic News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
+    },
+    {
+      "id": "89b595576a5a21bf47a997c69e8110f1",
+      "title": "Preparing for the 2026 US midterms",
+      "link": "https://www.anthropic.com/news/2026-us-midterms",
+      "summary": "",
+      "published_at": "",
+      "source": "Anthropic News",
+      "category": "company",
+      "importance": "high",
+      "body_preview": ""
     }
   ],
   "milestones": []
