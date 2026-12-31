@@ -1,6 +1,39 @@
 {
-  "generated_at": "2026-12-31T16:44:01.701003+00:00",
+  "generated_at": "2026-12-31T22:16:36.867247+00:00",
   "articles": [
+    {
+      "id": "39eb412c0e953c0a0a045ad54fee39fb",
+      "title": "AI is coming up with math that even experts find strange",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "summary": "",
+      "published_at": "2026-12-31T19:27:58+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "cfe20fc0054fbd515e7d3ebc15ea24d2",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "summary": "",
+      "published_at": "2026-12-31T18:30:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
+      "id": "37814e95b6fa551a9237193ce990d114",
+      "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+      "link": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+      "summary": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified. The post CMU&#8217;s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ appeared first on MarkTechPost .",
+      "published_at": "2026-12-31T17:58:14+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "fce9f52e0ea120b8094b7f4d79a1ac09",
       "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
@@ -585,6 +618,17 @@
       "body_preview": ""
     },
     {
+      "id": "bf7a87d21670cf23844d986b64c5f30b",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "summary": "",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "category": "tools",
+      "importance": "medium",
+      "body_preview": ""
+    },
+    {
       "id": "2e14c1cbb95a55c33ab194f883f2ea3c",
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
@@ -772,17 +816,6 @@
       "body_preview": ""
     },
     {
-      "id": "2a88414ce1baf1a1816821595513345c",
-      "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
-      "link": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
-      "summary": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost .",
-      "published_at": "2026-12-28T16:51:35+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "e2c116ba1dae18525029256e57792d73",
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -912,28 +945,6 @@
       "source": "MIT Technology Review AI",
       "category": "analysis",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "451ac0edb344475038dd7ee89a0b1fe4",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "summary": "",
-      "published_at": "2026-12-23T22:19:38+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "a7cf249726475923acbef3e7df3c8610",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "summary": "",
-      "published_at": "2026-12-23T18:51:10+00:00",
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "importance": "medium",
       "body_preview": ""
     },
     {
@@ -1242,61 +1253,6 @@
       "source": "Hugging Face Blog",
       "category": "tools",
       "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "99229303859566f7e3fe568618792af7",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "summary": "",
-      "published_at": "2026-12-17T19:24:18+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "7dfdf8195d1683f8b5ef1475c8d07f9b",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "summary": "",
-      "published_at": "2026-12-17T17:52:43+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "54322f41b3bc169aecdb80108a6f5062",
-      "title": "Global post-election report",
-      "link": "https://openai.com/index/global-post-election-report",
-      "summary": "",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "aef9762dcb9ca76a2c8d8f015717f4d3",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "summary": "EmbeddingGemma for Biomedicine",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "source": "Google AI Blog",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "b8d9579a8b90dfea28c607b99f145715",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "source": "Google AI Blog",
-      "category": "company",
-      "importance": "high",
       "body_preview": ""
     },
     {
