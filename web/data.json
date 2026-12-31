@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-30T21:25:50.493105+00:00",
+  "generated_at": "2026-12-31T01:47:50.092378+00:00",
   "articles": [
+    {
+      "id": "f1b07d4b332be46dc9da34e436af372f",
+      "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+      "link": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+      "summary": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more than another. Codex CLI comes 1st. The post 15 Best Agent Harnesses Compared: Same Model, Different Bill appeared first on MarkTechPost .",
+      "published_at": "2026-12-30T22:40:23+00:00",
+      "source": "MarkTechPost",
+      "category": "research",
+      "importance": "medium",
+      "body_preview": ""
+    },
     {
       "id": "8e265515156d04284e1b82c74f01765f",
       "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
@@ -827,17 +838,6 @@
       "body_preview": ""
     },
     {
-      "id": "0287f681aa6fff9b4270b4c878df9401",
-      "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
-      "link": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
-      "summary": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the numbers, the training code and how it compares with small-model peers. The post Meet Superintelligence 1: A 72.9M Reasoning Model appeared first on MarkTechPost .",
-      "published_at": "2026-12-27T10:47:20+00:00",
-      "source": "MarkTechPost",
-      "category": "research",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
       "id": "43e8aa5fe5649e28c17fc8a9dca3ffbd",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -1319,39 +1319,6 @@
       "source": "MIT Technology Review AI",
       "category": "analysis",
       "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "29f85456177df855009e89ab4b9a2dd4",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "link": "https://openai.com/business/customer-stories/perfectted",
-      "summary": "",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "source": "OpenAI News",
-      "category": "company",
-      "importance": "high",
-      "body_preview": ""
-    },
-    {
-      "id": "483ddcc7392059cdc3252d03ef280fa1",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "summary": "",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
-      "body_preview": ""
-    },
-    {
-      "id": "cddaa9b6c577d8fc97186fe9ac62e2e7",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "link": "https://huggingface.co/blog/smolswarm",
-      "summary": "",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "source": "Hugging Face Blog",
-      "category": "tools",
-      "importance": "medium",
       "body_preview": ""
     },
     {
